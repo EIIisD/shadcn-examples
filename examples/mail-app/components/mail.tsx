@@ -102,7 +102,7 @@ export function Mail({
           </Tabs>
         </ResizablePanel>
         <ResizableHandle hidden={isMobile} withHandle />
-        <ResizablePanel defaultSize={defaultLayout[2]} hidden={isMobile} minSize={30}>
+        <ResizablePanel defaultSize={40} hidden={isMobile} minSize={30}>
           {isMobile ? (
             <MailDisplayMobile mail={mails.find((item) => item.id === selectedMail?.id) || null} />
           ) : (
