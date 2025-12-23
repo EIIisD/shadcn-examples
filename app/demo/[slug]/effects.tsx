@@ -59,7 +59,7 @@ export default function Effects() {
 
   if (isInIframe) {
     return (
-      <div className="bg-gradient-to-b from-blue-500 to-blue-600 py-2">
+      <div className="from-accent-500 to-accent-600 bg-gradient-to-b py-2">
         <div className="flex items-center justify-between px-4">
           <Link href="/">
             <Logo className="invert" />

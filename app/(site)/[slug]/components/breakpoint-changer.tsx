@@ -37,30 +37,26 @@ export default function BreakpointChanger({ id }: { id: string }) {
             <p>Mobile</p>
           </TooltipContent>
         </Tooltip>
-        <ToggleGroupItem value="tablet">
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <ToggleGroupItem value="bold">
-                <Tablet />
-              </ToggleGroupItem>
-            </TooltipTrigger>
-            <TooltipContent>
-              <p>Tablet</p>
-            </TooltipContent>
-          </Tooltip>
-        </ToggleGroupItem>
-        <ToggleGroupItem value="desktop">
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <ToggleGroupItem value="desktop">
-                <Monitor />
-              </ToggleGroupItem>
-            </TooltipTrigger>
-            <TooltipContent>
-              <p>Desktop</p>
-            </TooltipContent>
-          </Tooltip>
-        </ToggleGroupItem>
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <ToggleGroupItem value="tablet">
+              <Tablet />
+            </ToggleGroupItem>
+          </TooltipTrigger>
+          <TooltipContent>
+            <p>Tablet</p>
+          </TooltipContent>
+        </Tooltip>
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <ToggleGroupItem value="desktop">
+              <Monitor />
+            </ToggleGroupItem>
+          </TooltipTrigger>
+          <TooltipContent>
+            <p>Desktop</p>
+          </TooltipContent>
+        </Tooltip>
       </ToggleGroup>
     </>
   );

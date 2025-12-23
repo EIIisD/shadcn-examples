@@ -36,7 +36,7 @@ const data = {
   user: {
     name: "shadcn",
     email: "m@example.com",
-    avatar: "/avatars/shadcn.jpg"
+    avatar: "https://bundui-images.netlify.app/avatars/01.png"
   },
   navMain: [
     {
@@ -155,11 +155,9 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
       <SidebarHeader>
         <SidebarMenu>
           <SidebarMenuItem>
-            <SidebarMenuButton asChild className="data-[slot=sidebar-menu-button]:!p-1.5">
-              <Link href="/">
-                <Logo />
-              </Link>
-            </SidebarMenuButton>
+            <Link href="/" className="flex w-full items-center p-1.5">
+              <Logo />
+            </Link>
           </SidebarMenuItem>
         </SidebarMenu>
       </SidebarHeader>

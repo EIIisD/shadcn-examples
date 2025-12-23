@@ -163,7 +163,7 @@ export default function Page() {
 
         <nav className="flex-1 p-4">
           <div className="space-y-2">
-            <div className="flex items-center gap-3 rounded-lg bg-red-50 p-2 text-red-600">
+            <div className="flex items-center gap-3 rounded-lg bg-gray-50 p-2 text-gray-600">
               <Building2 className="h-4 w-4" />
               <span className="text-sm font-medium">Office</span>
             </div>
@@ -230,7 +230,7 @@ export default function Page() {
                 key={index}
                 className="hover:bg-muted flex min-w-[80px] cursor-pointer flex-col items-center rounded-lg p-2"
                 onClick={() => setSelectedCategory(category.name)}>
-                <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-full bg-orange-100 text-2xl">
+                <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-full bg-accent-100 text-2xl">
                   {category.icon}
                 </div>
                 <span className="text-muted-foreground text-center text-xs">{category.name}</span>
@@ -259,7 +259,7 @@ export default function Page() {
                   <div className="p-4">
                     <h3 className="mb-1 font-semibold">{item.name}</h3>
                     <p className="text-muted-foreground mb-2 text-sm">{item.category}</p>
-                    <p className="text-lg font-bold text-blue-600">${item.price.toFixed(2)}</p>
+                    <p className="text-accent-600 text-lg font-bold">${item.price.toFixed(2)}</p>
                   </div>
                 </CardContent>
               </Card>
@@ -322,30 +322,30 @@ export default function Page() {
             <Button
               variant="outline"
               className="flex h-auto flex-col items-center bg-transparent p-4">
-              <div className="mb-2 flex h-8 w-8 items-center justify-center rounded-lg bg-green-100">
-                <span className="font-semibold text-green-600">$</span>
+              <div className="mb-2 flex h-8 w-8 items-center justify-center rounded-lg bg-accent-100">
+                <span className="font-semibold text-accent-600">$</span>
               </div>
               <span className="text-xs">Cash</span>
             </Button>
             <Button
               variant="outline"
               className="flex h-auto flex-col items-center bg-transparent p-4">
-              <div className="mb-2 flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100">
-                <CreditCard className="h-4 w-4 text-blue-600" />
+              <div className="bg-accent-100 mb-2 flex h-8 w-8 items-center justify-center rounded-lg">
+                <CreditCard className="text-accent-600 h-4 w-4" />
               </div>
               <span className="text-xs">Debit</span>
             </Button>
             <Button
               variant="outline"
               className="flex h-auto flex-col items-center bg-transparent p-4">
-              <div className="mb-2 flex h-8 w-8 items-center justify-center rounded-lg bg-purple-100">
-                <QrCode className="h-4 w-4 text-purple-600" />
+              <div className="mb-2 flex h-8 w-8 items-center justify-center rounded-lg bg-accent-100">
+                <QrCode className="h-4 w-4 text-accent-600" />
               </div>
               <span className="text-xs">Scan</span>
             </Button>
           </div>
 
-          <Button className="w-full bg-blue-600 py-3 text-white hover:bg-blue-700">
+          <Button className="bg-accent-600 hover:bg-accent-700 w-full py-3 text-white">
             Checkout ${total.toFixed(2)}
           </Button>
         </div>

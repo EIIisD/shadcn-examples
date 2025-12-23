@@ -44,7 +44,7 @@ const ChatContact = ({
       </div>
       <div className="text-muted-foreground flex items-center justify-between text-sm">
         <p className="truncate">{lastMessage}</p>
-        {hasUnread && <div className="ml-2 h-2 w-2 rounded-full bg-blue-500" />}
+        {hasUnread && <div className="bg-accent-500 ml-2 h-2 w-2 rounded-full" />}
       </div>
     </div>
   </div>

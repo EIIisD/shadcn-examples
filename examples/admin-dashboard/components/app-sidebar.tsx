@@ -38,7 +38,7 @@ const data = {
   user: {
     name: "shadcn",
     email: "m@example.com",
-    avatar: "/avatars/shadcn.jpg"
+    avatar: "https://bundui-images.netlify.app/avatars/01.png"
   },
   navMain: [
     {

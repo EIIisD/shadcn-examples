@@ -50,15 +50,15 @@ export default function ComponentIframe({ id, url }: ComponentIframeProps) {
     );
   }, [theme]);
 
+  const breakpointValue = selectedBreakpoint?.value as keyof typeof breakpoints | undefined;
+  const panelSize = breakpointValue ? breakpoints[breakpointValue] : breakpoints.desktop;
+
   return (
-    <div key={breakpoints[selectedBreakpoint?.value as "desktop" | "tablet" | "mobile"]}>
+    <div key={panelSize}>
       <ResizablePanelGroup
         direction="horizontal"
         className="w-30 overflow-visible! rounded-lg border-e-0">
-        <ResizablePanel
-          defaultSize={breakpoints[selectedBreakpoint?.value as "desktop" | "tablet" | "mobile"]}
-          minSize={34}
-          className="rounded-lg border">
+        <ResizablePanel defaultSize={panelSize} minSize={34} className="rounded-lg border">
           <iframe
             ref={iframeRef}
             src={`${url}?id=${id}`}
@@ -67,10 +67,7 @@ export default function ComponentIframe({ id, url }: ComponentIframeProps) {
           />
         </ResizablePanel>
         {!isMobile && <ResizableHandle withHandle className="bg-transparent" />}
-        <ResizablePanel
-          defaultSize={
-            100 - breakpoints[selectedBreakpoint?.value as "desktop" | "tablet" | "mobile"]
-          }></ResizablePanel>
+        <ResizablePanel defaultSize={100 - panelSize}></ResizablePanel>
       </ResizablePanelGroup>
     </div>
   );

@@ -49,7 +49,7 @@ export default async function CodeDialog({ example }: Props) {
       <DialogContent className="border-0 p-0 md:min-w-4xl">
         <div className="min-w-0 space-y-4 p-4">
           <h3 className="text-lg leading-none font-semibold">Install via Registry</h3>
-          <div className="rounded-md bg-zinc-950!">
+          <div className="rounded-md bg-gray-950!">
             <Tabs defaultValue={"npm"} className="relative w-full gap-0 border-none">
               <div className="border-b-border/20 border-b p-2">
                 <TabsList className="h-auto gap-2 bg-transparent">
@@ -76,7 +76,7 @@ export default async function CodeDialog({ example }: Props) {
             </Tabs>
           </div>
           <h3 className="text-lg leading-none font-semibold">Code</h3>
-          <div className="overflow-hidden rounded-md bg-zinc-950!">
+          <div className="overflow-hidden rounded-md bg-gray-950!">
             <div className="grid grid-cols-[200px_1fr]">
               {files && files.length ? (
                 <div className="min-h-[400px] border-e border-e-white/15">

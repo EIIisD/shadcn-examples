@@ -47,7 +47,7 @@ export function NavMain({
                     false
                   )}
                   {item?.isNew ? (
-                    <SidebarMenuBadge className="text-green-600">New</SidebarMenuBadge>
+                    <SidebarMenuBadge className="text-accent-600">New</SidebarMenuBadge>
                   ) : (
                     false
                   )}

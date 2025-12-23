@@ -340,8 +340,8 @@ function SecuritySection() {
         <CardContent className="space-y-4">
           <div className="flex items-center justify-between rounded-lg border p-4">
             <div className="flex items-center gap-3">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-red-100">
-                <span className="text-sm font-semibold text-red-600">G</span>
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-100">
+                <span className="text-sm font-semibold text-gray-600">G</span>
               </div>
               <div>
                 <h4 className="font-medium">Google Authenticator</h4>
@@ -350,15 +350,15 @@ function SecuritySection() {
                 </p>
               </div>
             </div>
-            <Badge variant="secondary" className="bg-green-100 text-green-700">
+            <Badge variant="secondary" className="bg-accent-100 text-accent-700">
               Activated
             </Badge>
           </div>
 
           <div className="flex items-center justify-between rounded-lg border p-4">
             <div className="flex items-center gap-3">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-100">
-                <span className="text-sm font-semibold text-blue-600">O</span>
+              <div className="bg-accent-100 flex h-8 w-8 items-center justify-center rounded-full">
+                <span className="text-accent-600 text-sm font-semibold">O</span>
               </div>
               <div>
                 <h4 className="font-medium">Okta Verify</h4>
@@ -375,8 +375,8 @@ function SecuritySection() {
 
           <div className="flex items-center justify-between rounded-lg border p-4">
             <div className="flex items-center gap-3">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-orange-100">
-                <span className="text-sm font-semibold text-orange-600">@</span>
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-accent-100">
+                <span className="text-sm font-semibold text-accent-600">@</span>
               </div>
               <div>
                 <h4 className="font-medium">E Mail verification</h4>
@@ -546,13 +546,13 @@ function BillingSection() {
         <CardContent className="p-6">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-green-100">
-                <span className="font-semibold text-green-600">⚡</span>
+              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-accent-100">
+                <span className="font-semibold text-accent-600">⚡</span>
               </div>
               <div>
                 <div className="flex items-center gap-2">
                   <h3 className="font-semibold">Business board basic</h3>
-                  <Badge variant="secondary" className="bg-green-100 text-green-700">
+                  <Badge variant="secondary" className="bg-accent-100 text-accent-700">
                     Active
                   </Badge>
                 </div>
@@ -574,8 +574,8 @@ function BillingSection() {
         <CardContent className="space-y-4">
           <div className="flex items-center justify-between rounded-lg border p-4">
             <div className="flex items-center gap-3">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100">
-                <span className="text-xs font-bold text-blue-600">VISA</span>
+              <div className="bg-accent-100 flex h-8 w-8 items-center justify-center rounded-lg">
+                <span className="text-accent-600 text-xs font-bold">VISA</span>
               </div>
               <div>
                 <div className="flex items-center gap-2">
@@ -594,8 +594,8 @@ function BillingSection() {
 
           <div className="flex items-center justify-between rounded-lg border p-4">
             <div className="flex items-center gap-3">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-orange-100">
-                <span className="text-xs font-bold text-orange-600">MC</span>
+              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-100">
+                <span className="text-xs font-bold text-accent-600">MC</span>
               </div>
               <div>
                 <span className="font-medium">Carolyn Perkins •••• 8461</span>
@@ -637,8 +637,8 @@ function BillingSection() {
                     variant={transaction.status === "Paid" ? "default" : "secondary"}
                     className={
                       transaction.status === "Paid"
-                        ? "bg-green-100 text-green-700"
-                        : "bg-yellow-100 text-yellow-700"
+                        ? "bg-accent-100 text-accent-700"
+                        : "bg-accent-100 text-accent-700"
                     }>
                     {transaction.status}
                   </Badge>

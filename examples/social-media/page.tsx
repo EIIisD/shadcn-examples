@@ -65,15 +65,15 @@ export default function Page() {
             <h3 className="mb-4 text-sm font-semibold">Your Communities</h3>
             <div className="space-y-2">
               <Link href="#" className="flex items-center text-sm">
-                <div className="mr-2 h-2 w-2 rounded-full bg-pink-500"></div>
+                <div className="mr-2 h-2 w-2 rounded-full bg-accent-500"></div>
                 Design Community
               </Link>
               <Link href="#" className="flex items-center text-sm">
-                <div className="mr-2 h-2 w-2 rounded-full bg-blue-500"></div>
+                <div className="bg-accent-500 mr-2 h-2 w-2 rounded-full"></div>
                 Tech Enthusiasts
               </Link>
               <Link href="#" className="flex items-center text-sm">
-                <div className="mr-2 h-2 w-2 rounded-full bg-green-500"></div>
+                <div className="mr-2 h-2 w-2 rounded-full bg-accent-500"></div>
                 Sustainability
               </Link>
             </div>
@@ -96,16 +96,28 @@ export default function Page() {
                 />
                 <div className="mt-4 flex items-center justify-between">
                   <div className="flex space-x-1">
-                    <Button variant="ghost" size="sm" className="text-blue-500 hover:bg-blue-50">
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      className="text-accent-500 hover:bg-accent-50">
                       <ImageIcon />
                     </Button>
-                    <Button variant="ghost" size="sm" className="text-blue-500 hover:bg-blue-50">
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      className="text-accent-500 hover:bg-accent-50">
                       <Smile />
                     </Button>
-                    <Button variant="ghost" size="sm" className="text-blue-500 hover:bg-blue-50">
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      className="text-accent-500 hover:bg-accent-50">
                       <Calendar />
                     </Button>
-                    <Button variant="ghost" size="sm" className="text-blue-500 hover:bg-blue-50">
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      className="text-accent-500 hover:bg-accent-50">
                       <MapPin />
                     </Button>
                   </div>
@@ -143,25 +155,25 @@ export default function Page() {
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="flex items-center space-x-2 hover:text-red-500">
+                      className="flex items-center space-x-2 hover:text-gray-500">
                       <Heart className="h-4 w-4" />
                       <span className="text-sm">62</span>
                     </Button>
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="flex items-center space-x-2 hover:text-green-500">
+                      className="flex items-center space-x-2 hover:text-accent-500">
                       <Repeat2 className="h-4 w-4" />
                       <span className="text-sm">23</span>
                     </Button>
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="flex items-center space-x-2 hover:text-blue-500">
+                      className="hover:text-accent-500 flex items-center space-x-2">
                       <MessageCircle className="h-4 w-4" />
                       <span className="text-sm">45</span>
                     </Button>
-                    <Button variant="ghost" size="sm" className="hover:text-blue-500">
+                    <Button variant="ghost" size="sm" className="hover:text-accent-500">
                       <Share className="h-4 w-4" />
                     </Button>
                   </div>
@@ -203,25 +215,25 @@ export default function Page() {
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="flex items-center space-x-2 hover:text-red-500">
+                      className="flex items-center space-x-2 hover:text-gray-500">
                       <Heart className="h-4 w-4" />
                       <span className="text-sm">128</span>
                     </Button>
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="flex items-center space-x-2 hover:text-green-500">
+                      className="flex items-center space-x-2 hover:text-accent-500">
                       <Repeat2 className="h-4 w-4" />
                       <span className="text-sm">34</span>
                     </Button>
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="flex items-center space-x-2 hover:text-blue-500">
+                      className="hover:text-accent-500 flex items-center space-x-2">
                       <MessageCircle className="h-4 w-4" />
                       <span className="text-sm">67</span>
                     </Button>
-                    <Button variant="ghost" size="sm" className="hover:text-blue-500">
+                    <Button variant="ghost" size="sm" className="hover:text-accent-500">
                       <Share className="h-4 w-4" />
                     </Button>
                   </div>
@@ -299,19 +311,19 @@ export default function Page() {
             <CardContent>
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <span className="font-medium text-blue-600">#TechInnovation</span>
+                  <span className="text-accent-600 font-medium">#TechInnovation</span>
                   <span className="text-muted-foreground text-sm">5.2K posts</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="font-medium text-blue-600">#ArtificialIntelligence</span>
+                  <span className="text-accent-600 font-medium">#ArtificialIntelligence</span>
                   <span className="text-muted-foreground text-sm">12K posts</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="font-medium text-blue-600">#ClimateAction</span>
+                  <span className="text-accent-600 font-medium">#ClimateAction</span>
                   <span className="text-muted-foreground text-sm">8.7K posts</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="font-medium text-blue-600">#SpaceExploration</span>
+                  <span className="text-accent-600 font-medium">#SpaceExploration</span>
                   <span className="text-muted-foreground text-sm">3.9K posts</span>
                 </div>
               </div>

@@ -1,10 +1,10 @@
 import { create } from "zustand";
 
 export const breakpoints = {
-  ["desktop"]: 100,
-  ["tablet"]: 50,
-  ["mobile"]: 0
-};
+  desktop: 100,
+  tablet: 50,
+  mobile: 34
+} as const;
 
 export interface BreakpointType {
   id: string;

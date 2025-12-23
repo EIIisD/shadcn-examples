@@ -10,6 +10,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import data from "../data.json";
 import ExamplePagination from "@/app/(site)/[slug]/components/pagination";
 import BreakpointChanger from "@/app/(site)/[slug]/components/breakpoint-changer";
+import { PlaceholderImage } from "@/components/placeholder-image";
 
 export default function ExampleDetail({ example }: { example: Example }) {
   const exampleIndex = data.findIndex((a) => a.href === example.href);
@@ -57,11 +58,7 @@ export default function ExampleDetail({ example }: { example: Example }) {
 
         <div className="block overflow-hidden rounded-lg border lg:hidden">
           <figure>
-            <img
-              src={`${process.env.BASE_URL}/example-images/${example.href}.png`}
-              className="w-full object-cover"
-              alt={`shadcn example ${example.meta.title}`}
-            />
+            <PlaceholderImage title={example.meta.title} className="w-full" />
           </figure>
         </div>
 

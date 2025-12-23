@@ -182,38 +182,38 @@ export function EventDialog({ event, isOpen, onClose, onSave, onDelete }: EventD
     {
       value: "sky",
       label: "Sky",
-      bgClass: "bg-sky-400 data-[state=checked]:bg-sky-400",
-      borderClass: "border-sky-400 data-[state=checked]:border-sky-400"
+      bgClass: "bg-accent-400 data-[state=checked]:bg-accent-400",
+      borderClass: "border-accent-400 data-[state=checked]:border-accent-400"
     },
     {
       value: "amber",
       label: "Amber",
-      bgClass: "bg-amber-400 data-[state=checked]:bg-amber-400",
-      borderClass: "border-amber-400 data-[state=checked]:border-amber-400"
+      bgClass: "bg-accent-400 data-[state=checked]:bg-accent-400",
+      borderClass: "border-accent-400 data-[state=checked]:border-accent-400"
     },
     {
       value: "violet",
       label: "Violet",
-      bgClass: "bg-violet-400 data-[state=checked]:bg-violet-400",
-      borderClass: "border-violet-400 data-[state=checked]:border-violet-400"
+      bgClass: "bg-accent-500 data-[state=checked]:bg-accent-500",
+      borderClass: "border-accent-500 data-[state=checked]:border-accent-500"
     },
     {
       value: "rose",
       label: "Rose",
-      bgClass: "bg-rose-400 data-[state=checked]:bg-rose-400",
-      borderClass: "border-rose-400 data-[state=checked]:border-rose-400"
+      bgClass: "bg-accent-600 data-[state=checked]:bg-accent-600",
+      borderClass: "border-accent-600 data-[state=checked]:border-accent-600"
     },
     {
       value: "emerald",
       label: "Emerald",
-      bgClass: "bg-emerald-400 data-[state=checked]:bg-emerald-400",
-      borderClass: "border-emerald-400 data-[state=checked]:border-emerald-400"
+      bgClass: "bg-accent-700 data-[state=checked]:bg-accent-700",
+      borderClass: "border-accent-700 data-[state=checked]:border-accent-700"
     },
     {
       value: "orange",
       label: "Orange",
-      bgClass: "bg-orange-400 data-[state=checked]:bg-orange-400",
-      borderClass: "border-orange-400 data-[state=checked]:border-orange-400"
+      bgClass: "bg-accent-800 data-[state=checked]:bg-accent-800",
+      borderClass: "border-accent-800 data-[state=checked]:border-accent-800"
     }
   ];
 

@@ -14,7 +14,7 @@ export default function TaskDetailPage() {
           <div className="space-y-1">
             <h1 className="text-foreground text-2xl font-semibold">Workplace Safety Guide 2024</h1>
             <div className="flex items-center gap-2">
-              <Badge variant="secondary" className="border-red-200 bg-red-50 text-red-700">
+              <Badge variant="secondary" className="border-gray-200 bg-gray-50 text-gray-700">
                 To-Do
               </Badge>
             </div>
@@ -34,14 +34,14 @@ export default function TaskDetailPage() {
               <div className="flex items-center gap-3">
                 <div className="bg-card flex items-center gap-2 rounded-lg border px-3 py-2">
                   <Avatar className="h-6 w-6">
-                    <AvatarImage src="/professional-man.jpg" />
+                    <AvatarImage src="https://bundui-images.netlify.app/avatars/04.png" />
                     <AvatarFallback>RS</AvatarFallback>
                   </Avatar>
                   <span className="text-sm font-medium">Raden Sam Pitak</span>
                 </div>
                 <div className="bg-card flex items-center gap-2 rounded-lg border px-3 py-2">
                   <Avatar className="h-6 w-6">
-                    <AvatarImage src="/professional-man-glasses.png" />
+                    <AvatarImage src="https://bundui-images.netlify.app/avatars/08.png" />
                     <AvatarFallback>JK</AvatarFallback>
                   </Avatar>
                   <span className="text-sm font-medium">James Kokoklomel</span>
@@ -61,7 +61,9 @@ export default function TaskDetailPage() {
             {/* Priority */}
             <div className="space-y-3">
               <h3 className="text-muted-foreground text-sm font-medium">Priority</h3>
-              <Badge variant="secondary" className="w-fit border-blue-200 bg-blue-50 text-blue-700">
+              <Badge
+                variant="secondary"
+                className="border-accent-200 bg-accent-50 text-accent-700 w-fit">
                 Low
               </Badge>
             </div>
@@ -75,8 +77,8 @@ export default function TaskDetailPage() {
               <Card className="p-4">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <div className="rounded-lg bg-red-100 p-2">
-                      <FileText className="h-4 w-4 text-red-600" />
+                    <div className="rounded-lg bg-gray-100 p-2">
+                      <FileText className="h-4 w-4 text-gray-600" />
                     </div>
                     <div>
                       <p className="text-sm font-medium">1248371294812.pdf</p>
@@ -98,8 +100,8 @@ export default function TaskDetailPage() {
               <Card className="p-4">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <div className="rounded-lg bg-red-100 p-2">
-                      <FileText className="h-4 w-4 text-red-600" />
+                    <div className="rounded-lg bg-gray-100 p-2">
+                      <FileText className="h-4 w-4 text-gray-600" />
                     </div>
                     <div>
                       <p className="text-sm font-medium">guideline fix_2024.pdf</p>
@@ -121,8 +123,8 @@ export default function TaskDetailPage() {
               <Card className="p-4">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <div className="rounded-lg bg-red-100 p-2">
-                      <FileText className="h-4 w-4 text-red-600" />
+                    <div className="rounded-lg bg-gray-100 p-2">
+                      <FileText className="h-4 w-4 text-gray-600" />
                     </div>
                     <div>
                       <p className="text-sm font-medium">21412981364.pdf</p>
@@ -147,7 +149,7 @@ export default function TaskDetailPage() {
         <div className="space-y-3">
           <h3 className="text-muted-foreground text-sm font-medium">Description</h3>
           <Card className="p-4">
-            <div className="border-l-4 border-blue-500 pl-4">
+            <div className="border-accent-500 border-l-4 pl-4">
               <p className="text-foreground text-sm leading-relaxed">
                 Create a comprehensive safety guide for the workplace, focusing on updated safety
                 protocols, regulations, and best practices for 2024. The guide should cover
@@ -168,7 +170,7 @@ export default function TaskDetailPage() {
           </div>
 
           <Card className="p-4">
-            <div className="border-l-4 border-blue-500 pl-4">
+            <div className="border-accent-500 border-l-4 pl-4">
               <p className="text-muted-foreground text-sm">
                 The guide should be aligned with current industry standards and legal requirements,
                 promoting a safe and healthy work environment for everyone.
@@ -180,15 +182,15 @@ export default function TaskDetailPage() {
           <div className="space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <span className="text-green-600">✅</span>
+                <span className="text-accent-600">✅</span>
                 <h3 className="font-medium">Task - Phase 1</h3>
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-muted-foreground text-sm">3/4</span>
                 <div className="flex gap-1">
-                  <div className="h-2 w-8 rounded-full bg-green-500"></div>
-                  <div className="h-2 w-8 rounded-full bg-green-500"></div>
-                  <div className="h-2 w-8 rounded-full bg-green-500"></div>
+                  <div className="h-2 w-8 rounded-full bg-accent-500"></div>
+                  <div className="h-2 w-8 rounded-full bg-accent-500"></div>
+                  <div className="h-2 w-8 rounded-full bg-accent-500"></div>
                   <div className="bg-muted h-2 w-8 rounded-full"></div>
                 </div>
               </div>

@@ -46,14 +46,14 @@ const featuredPlaylists: Playlist[] = [
     title: "Today's Top Hits",
     followers: "4,223,172 Followers",
     image: "/sunglasses-on-dark-background.png",
-    color: "from-slate-900 to-slate-600"
+    color: "from-gray-900 to-gray-600"
   },
   {
     id: "2",
     title: "Pop Hits",
     followers: "8,823,823 Followers",
     image: "/woman-in-pink-hat.png",
-    color: "from-blue-500 to-blue-300"
+    color: "from-accent-500 to-accent-300"
   },
   {
     id: "3",
@@ -105,7 +105,7 @@ const userPlaylists: Playlist[] = [
     title: "Acoustic Songs",
     followers: "41 Songs",
     image: "/acoustic-guitar-player.png",
-    color: "from-blue-300 to-blue-100"
+    color: "from-accent-300 to-accent-100"
   },
   {
     id: "10",
@@ -126,7 +126,7 @@ const userPlaylists: Playlist[] = [
     title: "Best Night Hits",
     followers: "52 Songs",
     image: "/night-city-lights-music.png",
-    color: "from-indigo-900 to-indigo-700"
+    color: "from-accent-900 to-accent-700"
   }
 ];
 

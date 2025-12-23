@@ -11,7 +11,7 @@ export function InstructorProfile() {
       <CardContent>
         <div className="flex gap-4">
           <Avatar className="h-16 w-16">
-            <AvatarImage src="/professional-instructor-headshot.jpg" />
+            <AvatarImage src="https://bundui-images.netlify.app/avatars/06.png" />
             <AvatarFallback>DT</AvatarFallback>
           </Avatar>
 
@@ -20,9 +20,9 @@ export function InstructorProfile() {
               <h3 className="text-lg font-semibold">David Travis</h3>
               <div className="flex items-center gap-1">
                 {[...Array(4)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
+                  <Star key={i} className="h-4 w-4 fill-accent-400 text-accent-400" />
                 ))}
-                <Star className="h-4 w-4 fill-yellow-400/50 text-yellow-400" />
+                <Star className="h-4 w-4 fill-accent-400/50 text-accent-400" />
                 <span className="text-muted-foreground ml-2 text-sm">4.5 rating</span>
               </div>
             </div>

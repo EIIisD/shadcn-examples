@@ -68,8 +68,8 @@ export function HeaderSearch() {
               }}>
               <CircleDotDashedIcon />
               <span>{item.meta.title}</span>
-              {item?.isComing ? <Badge className="ms-2 bg-orange-600">Coming Soon</Badge> : null}
-              {item?.isNew ? <Badge className="bg-green-600">New</Badge> : false}
+              {item?.isComing ? <Badge className="ms-2 bg-accent-600">Coming Soon</Badge> : null}
+              {item?.isNew ? <Badge className="bg-accent-600">New</Badge> : false}
             </CommandItem>
           ))}
         </CommandList>

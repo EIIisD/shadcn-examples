@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 export default function ChangelogPage() {
   return (
     <div className="min-h-screen p-4">
-      <header className="relative overflow-hidden rounded-xl bg-gradient-to-br from-blue-600 to-purple-600 p-8 text-center text-white shadow-lg md:p-16 lg:p-20">
+      <header className="from-accent-600 relative overflow-hidden rounded-xl bg-gradient-to-br to-purple-600 p-8 text-center text-white shadow-lg md:p-16 lg:p-20">
         <div className="relative z-10 mx-auto max-w-4xl space-y-4">
           <h1 className="text-3xl font-bold tracking-tight md:text-5xl">What&apos;s new?</h1>
           <p className="text-lg text-balance opacity-80 sm:text-xl">
@@ -22,10 +22,10 @@ export default function ChangelogPage() {
             <div className="grid gap-4">
               <h2 className="text-2xl font-bold">Version 4.2.92</h2>
               <div className="flex flex-wrap gap-2">
-                <Badge className="bg-purple-500/20 text-purple-600 hover:bg-purple-500/30">
+                <Badge className="bg-accent-500/20 text-accent-600 hover:bg-accent-500/30">
                   Improvements
                 </Badge>
-                <Badge className="bg-red-500/20 text-red-600 hover:bg-red-500/30">Bug Fixes</Badge>
+                <Badge className="bg-gray-500/20 text-gray-600 hover:bg-gray-500/30">Bug Fixes</Badge>
               </div>
               <div className="grid gap-2">
                 <h3 className="text-lg font-semibold">Improvements</h3>
@@ -41,7 +41,7 @@ export default function ChangelogPage() {
                 </ul>
               </div>
               <Image
-                src="/admin-dashboard.png"
+                src="/example-images/admin-dashboard.png"
                 alt="Screenshot of improved tooltip UI in settings"
                 width={600}
                 height={400}
@@ -59,10 +59,10 @@ export default function ChangelogPage() {
             <div className="grid gap-4">
               <h2 className="text-2xl font-bold">Version 4.2.88</h2>
               <div className="flex flex-wrap gap-2">
-                <Badge className="bg-purple-500/20 text-purple-600 hover:bg-purple-500/30">
+                <Badge className="bg-accent-500/20 text-accent-600 hover:bg-accent-500/30">
                   Improvements
                 </Badge>
-                <Badge className="bg-red-500/20 text-red-600 hover:bg-red-500/30">Bug Fixes</Badge>
+                <Badge className="bg-gray-500/20 text-gray-600 hover:bg-gray-500/30">Bug Fixes</Badge>
               </div>
               <div className="grid gap-2">
                 <h3 className="text-lg font-semibold">Improvements</h3>
@@ -90,7 +90,7 @@ export default function ChangelogPage() {
             <div className="grid gap-4">
               <h2 className="text-2xl font-bold">Version 4.2.85</h2>
               <div className="flex flex-wrap gap-2">
-                <Badge className="bg-purple-500/20 text-purple-600 hover:bg-purple-500/30">
+                <Badge className="bg-accent-500/20 text-accent-600 hover:bg-accent-500/30">
                   New Features
                 </Badge>
               </div>

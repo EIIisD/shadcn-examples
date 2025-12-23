@@ -21,12 +21,12 @@ export default function ExamplePagination({
                 <ChevronLeft className="h-4 w-4" />
                 {prevExample.meta.title}
                 {prevExample.isComing ? (
-                  <Badge variant="outline" className="text-orange-500">
+                  <Badge variant="outline" className="text-accent-500">
                     Soon
                   </Badge>
                 ) : null}
                 {prevExample.isNew ? (
-                  <Badge variant="outline" className="text-green-600">
+                  <Badge variant="outline" className="text-accent-600">
                     New
                   </Badge>
                 ) : null}
@@ -45,12 +45,12 @@ export default function ExamplePagination({
             <CardContent className="flex h-full flex-col justify-between p-4 text-right">
               <div className="text-foreground flex items-center justify-end gap-2 font-medium">
                 {nextExample.isComing ? (
-                  <Badge variant="outline" className="text-orange-500">
+                  <Badge variant="outline" className="text-accent-500">
                     Soon
                   </Badge>
                 ) : null}
                 {nextExample.isNew ? (
-                  <Badge variant="outline" className="text-green-600">
+                  <Badge variant="outline" className="text-accent-600">
                     New
                   </Badge>
                 ) : null}

@@ -46,7 +46,7 @@ export function ChatInterface({
               ) : (
                 <>
                   <Avatar>
-                    <AvatarFallback className="bg-blue-500">AI</AvatarFallback>
+                    <AvatarFallback className="bg-accent-500">AI</AvatarFallback>
                   </Avatar>
                   <div className="flex-1">
                     <div className="bg-muted rounded-lg border p-4">
@@ -76,7 +76,7 @@ export function ChatInterface({
           {isLoading && (
             <div className="flex gap-4">
               <Avatar className="h-8 w-8">
-                <AvatarFallback className="bg-blue-500">AI</AvatarFallback>
+                <AvatarFallback className="bg-accent-500">AI</AvatarFallback>
               </Avatar>
               <div className="flex-1">
                 <div className="bg-muted rounded-lg border p-4">

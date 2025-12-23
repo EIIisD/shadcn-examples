@@ -46,46 +46,46 @@ type FileItem = (typeof allFileItems)[number];
 function getFileIcon(iconType: string) {
   switch (iconType) {
     case "folder":
-      return <Folder className="h-5 w-5 text-yellow-600" />;
+      return <Folder className="h-5 w-5 text-accent-600" />;
     case "figma":
       return (
-        <div className="flex h-5 w-5 items-center justify-center rounded bg-purple-500 text-xs font-bold text-white">
+        <div className="flex h-5 w-5 items-center justify-center rounded bg-accent-500 text-xs font-bold text-white">
           F
         </div>
       );
     case "sketch":
       return (
-        <div className="flex h-5 w-5 items-center justify-center rounded bg-yellow-500 text-xs font-bold text-white">
+        <div className="flex h-5 w-5 items-center justify-center rounded bg-accent-500 text-xs font-bold text-white">
           S
         </div>
       );
     case "word":
       return (
-        <div className="flex h-5 w-5 items-center justify-center rounded bg-blue-600 text-xs font-bold text-white">
+        <div className="bg-accent-600 flex h-5 w-5 items-center justify-center rounded text-xs font-bold text-white">
           W
         </div>
       );
     case "illustrator":
       return (
-        <div className="flex h-5 w-5 items-center justify-center rounded bg-orange-600 text-xs font-bold text-white">
+        <div className="flex h-5 w-5 items-center justify-center rounded bg-accent-600 text-xs font-bold text-white">
           Ai
         </div>
       );
     case "photoshop":
       return (
-        <div className="flex h-5 w-5 items-center justify-center rounded bg-blue-800 text-xs font-bold text-white">
+        <div className="bg-accent-800 flex h-5 w-5 items-center justify-center rounded text-xs font-bold text-white">
           Ps
         </div>
       );
     case "pdf":
       return (
-        <div className="flex h-5 w-5 items-center justify-center rounded bg-red-600 text-xs font-bold text-white">
+        <div className="flex h-5 w-5 items-center justify-center rounded bg-gray-600 text-xs font-bold text-white">
           <FileTextIcon className="size-3" />
         </div>
       );
     case "audio":
       return (
-        <div className="flex h-5 w-5 items-center justify-center rounded bg-green-600 text-xs font-bold text-white">
+        <div className="flex h-5 w-5 items-center justify-center rounded bg-accent-600 text-xs font-bold text-white">
           ♪
         </div>
       );
@@ -383,7 +383,7 @@ export function FileManager() {
                       <DropdownMenuSeparator />
                       <DropdownMenuItem>Move</DropdownMenuItem>
                       <DropdownMenuItem>Copy</DropdownMenuItem>
-                      <DropdownMenuItem className="text-red-600!">Delete</DropdownMenuItem>
+                      <DropdownMenuItem className="text-gray-600!">Delete</DropdownMenuItem>
                     </DropdownMenuContent>
                   </DropdownMenu>
                 </div>

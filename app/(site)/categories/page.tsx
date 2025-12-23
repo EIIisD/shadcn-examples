@@ -35,7 +35,7 @@ export default function Page() {
               {item.meta.title}
               {item?.isComing ? "(Soon)" : false}
               {item?.isNew ? (
-                <Badge className="absolute -end-2 -top-2 bg-green-600">New</Badge>
+                <Badge className="absolute -end-2 -top-2 bg-accent-600">New</Badge>
               ) : (
                 false
               )}

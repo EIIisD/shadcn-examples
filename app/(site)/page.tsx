@@ -1,10 +1,9 @@
 import React from "react";
 import data from "@/app/(site)/[slug]/data.json";
-import ComponentIframe from "@/app/(site)/[slug]/components/component-iframe";
-import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { PlaceholderImage } from "@/components/placeholder-image";
 
 export default function Page() {
   const lastExample = data.filter((a) => a.isNew).slice(-1)[0];
@@ -86,11 +85,9 @@ export default function Page() {
                 key={key}
                 href={`/${item.href}`}
                 className="group relative aspect-video w-full overflow-hidden rounded-md border">
-                <Image
-                  src={`${process.env.BASE_URL}/example-images/${item.href}.png`}
-                  className="w-full bg-top object-cover hover:border-slate-400"
-                  fill
-                  alt={`shadcn examples ${item.meta.title}`}
+                <PlaceholderImage
+                  title={item.meta.title}
+                  className="absolute inset-0 size-full"
                 />
                 <div className="bg-background/40 absolute inset-0 grid place-items-center font-medium opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100">
                   {item.meta.title}

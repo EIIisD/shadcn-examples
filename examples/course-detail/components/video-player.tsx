@@ -12,7 +12,7 @@ export function VideoPlayer() {
     <Card className="overflow-hidden py-0">
       <div className="from-muted to-muted/50 relative aspect-video bg-gradient-to-br">
         {/* Video placeholder with instructor image */}
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 to-slate-800">
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-800">
           <img
             src="https://plus.unsplash.com/premium_photo-1682126202084-f23c6cee5dbc?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
             alt="Course instructor"
