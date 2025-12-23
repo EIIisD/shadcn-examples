@@ -47,7 +47,7 @@ export default function ComingSoon() {
 
         <div className="flex flex-col items-center space-y-20 text-center">
           <div className="relative z-10 flex flex-col items-center space-y-2 text-center">
-            <h1 className="text-4xl font-bold text-[#6a5acd] lg:text-5xl">Coming Soon</h1>
+            <h1 className="text-4xl font-bold text-accent-600 lg:text-5xl">Coming Soon</h1>
             <p className="text-muted-foreground lg:text-lg">Stay Connected, Stay Updated!</p>
           </div>
 

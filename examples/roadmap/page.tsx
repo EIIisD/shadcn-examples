@@ -88,30 +88,30 @@ const Roadmap = () => {
     {
       status: "completed",
       title: "Completed",
-      icon: <CheckCircle className="h-5 w-5 text-green-500" />,
-      bgColor: "bg-green-50 dark:bg-green-950",
-      borderColor: "border-green-200  dark:border-green-800"
+      icon: <CheckCircle className="text-accent-500 h-5 w-5" />,
+      bgColor: "bg-accent-50 dark:bg-accent-950",
+      borderColor: "border-accent-200  dark:border-accent-800"
     },
     {
       status: "in-progress",
       title: "In Progress",
-      icon: <Clock className="h-5 w-5 text-blue-500" />,
-      bgColor: "bg-blue-50 dark:bg-blue-950",
-      borderColor: "border-blue-200 dark:border-blue-800"
+      icon: <Clock className="text-accent-500 h-5 w-5" />,
+      bgColor: "bg-accent-50 dark:bg-accent-950",
+      borderColor: "border-accent-200 dark:border-accent-800"
     },
     {
       status: "planned",
       title: "Planned",
-      icon: <Lightbulb className="h-5 w-5 text-orange-500" />,
-      bgColor: "bg-orange-50 dark:bg-orange-950",
-      borderColor: "border-orange-200 dark:border-orange-800"
+      icon: <Lightbulb className="text-accent-500 h-5 w-5" />,
+      bgColor: "bg-accent-50 dark:bg-accent-950",
+      borderColor: "border-accent-200 dark:border-accent-800"
     },
     {
       status: "future",
       title: "Future",
-      icon: <Rocket className="h-5 w-5 text-blue-500" />,
-      bgColor: "bg-purple-50 dark:bg-purple-950",
-      borderColor: "border-purple-200 dark:border-purple-800"
+      icon: <Rocket className="text-accent-500 h-5 w-5" />,
+      bgColor: "bg-accent-50 dark:bg-accent-950",
+      borderColor: "border-accent-200 dark:border-accent-800"
     }
   ];
 
@@ -124,12 +124,12 @@ const Roadmap = () => {
       <div className="mx-auto max-w-7xl px-4">
         {/* Header */}
         <div className="mx-auto mb-16 max-w-5xl text-center">
-          <Badge variant="secondary" className="mb-4 bg-indigo-100 text-indigo-700">
+          <Badge variant="secondary" className="bg-accent-100 text-accent-700 mb-4">
             <Rocket className="mr-1 h-4 w-4" />
             Product Roadmap
           </Badge>
           <h1 className="mb-4 flex justify-center gap-2 text-4xl font-bold lg:text-5xl">
-            <span className="block bg-gradient-to-b from-indigo-500 to-blue-600 bg-clip-text text-transparent">
+            <span className="to-accent-600 from-accent-500 block bg-gradient-to-b bg-clip-text text-transparent">
               App
             </span>{" "}
             Roadmap

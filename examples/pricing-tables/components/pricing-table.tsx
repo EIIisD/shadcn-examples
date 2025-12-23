@@ -52,7 +52,7 @@ const plans: Plan[] = [
     billedYearlyText: "Billed at $60 /yr",
     discount: "44% off",
     buttonText: "Get started",
-    buttonColorClass: "bg-[#007bff] hover:bg-[#0069d9] text-white",
+    buttonColorClass: "bg-accent-600 hover:bg-accent-700 text-white",
     features: [
       { text: "1 active project", included: true },
       { text: "25 MB upload limit", included: true },
@@ -73,7 +73,7 @@ const plans: Plan[] = [
     discount: "27% off",
     isPopular: true,
     buttonText: "Get started",
-    buttonColorClass: "bg-[#8a2be2] hover:bg-[#7a24cc] text-white",
+    buttonColorClass: "bg-accent-600 hover:bg-accent-700 text-white",
     features: [
       { text: "5 active projects", included: true },
       { text: "75 MB upload limit", included: true },
@@ -94,7 +94,7 @@ const plans: Plan[] = [
     billedYearlyText: "Billed at $372 /yr",
     discount: "18% off",
     buttonText: "Get started",
-    buttonColorClass: "bg-[#ffc107] hover:bg-[#e0a800] text-black",
+    buttonColorClass: "bg-accent-500 hover:bg-accent-600 text-black",
     features: [
       { text: "Unlimited active projects", included: true },
       { text: "10 GB upload limit", included: true },
@@ -148,10 +148,10 @@ export default function PricingTable() {
               key={plan.name}
               className={cn(
                 "bg-muted relative flex flex-col rounded-xl border p-6",
-                plan.isPopular && "border-2 border-[#8a2be2] shadow-xl"
+                plan.isPopular && "border-2 border-accent-600 shadow-xl"
               )}>
               {plan.isPopular && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-[#8a2be2] px-3 py-1 text-xs font-semibold text-white">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-accent-600 px-3 py-1 text-xs font-semibold text-white">
                   Most Popular
                 </div>
               )}
@@ -162,9 +162,9 @@ export default function PricingTable() {
                 <div
                   className={cn(
                     "absolute top-6 right-6 rounded-full px-2 py-1 text-xs font-semibold",
-                    plan.name === "Tiny" && "bg-background text-[#007bff]",
-                    plan.name === "Solo" && "bg-background text-[#8a2be2]",
-                    plan.name === "Pro" && "bg-background text-[#ffc107]"
+                    plan.name === "Tiny" && "bg-background text-accent-600",
+                    plan.name === "Solo" && "bg-background text-accent-600",
+                    plan.name === "Pro" && "bg-background text-accent-500"
                   )}>
                   {plan.discount}
                 </div>
@@ -200,9 +200,9 @@ export default function PricingTable() {
                   {plan.features.map((feature, index) => (
                     <li key={index} className="flex items-center text-sm">
                       {feature.included ? (
-                        <CheckCircle2 className="mr-2 h-4 w-4 flex-shrink-0 text-green-500" />
+                        <CheckCircle2 className="mr-2 h-4 w-4 flex-shrink-0 text-accent-500" />
                       ) : (
-                        <XCircle className="mr-2 h-4 w-4 flex-shrink-0 text-red-500" />
+                        <XCircle className="mr-2 h-4 w-4 flex-shrink-0 text-gray-500" />
                       )}
                       {feature.text}
                     </li>
@@ -216,9 +216,9 @@ export default function PricingTable() {
                       {plan.additionalFeatures.map((feature, index) => (
                         <li key={index} className="flex items-center text-sm">
                           {feature.included ? (
-                            <CheckCircle2 className="mr-2 h-4 w-4 flex-shrink-0 text-green-500" />
+                            <CheckCircle2 className="mr-2 h-4 w-4 flex-shrink-0 text-accent-500" />
                           ) : (
-                            <XCircle className="mr-2 h-4 w-4 flex-shrink-0 text-red-500" />
+                            <XCircle className="mr-2 h-4 w-4 flex-shrink-0 text-gray-500" />
                           )}
                           {feature.text}
                         </li>

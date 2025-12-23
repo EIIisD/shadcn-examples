@@ -33,7 +33,7 @@ const initialSections: TodoSectionType[] = [
         priority: "important",
         progress: 74,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       },
       {
         id: "2",
@@ -41,7 +41,7 @@ const initialSections: TodoSectionType[] = [
         completed: true,
         progress: 38,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       }
     ]
   },
@@ -56,7 +56,7 @@ const initialSections: TodoSectionType[] = [
         completed: true,
         progress: 10,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       },
       {
         id: "4",
@@ -65,7 +65,7 @@ const initialSections: TodoSectionType[] = [
         priority: "new-product",
         progress: 83,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       },
       {
         id: "5",
@@ -74,7 +74,7 @@ const initialSections: TodoSectionType[] = [
         priority: "delayed",
         progress: 4,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       }
     ]
   },
@@ -89,7 +89,7 @@ const initialSections: TodoSectionType[] = [
         completed: false,
         progress: 10,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       },
       {
         id: "7",
@@ -98,7 +98,7 @@ const initialSections: TodoSectionType[] = [
         priority: "delayed",
         progress: 83,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       },
       {
         id: "8",
@@ -107,7 +107,7 @@ const initialSections: TodoSectionType[] = [
         priority: "delayed",
         progress: 4,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       },
       {
         id: "9",
@@ -115,7 +115,7 @@ const initialSections: TodoSectionType[] = [
         completed: true,
         progress: 74,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       },
       {
         id: "10",
@@ -123,7 +123,7 @@ const initialSections: TodoSectionType[] = [
         completed: false,
         progress: 38,
         comments: 18,
-        avatar: "/avatars/jm.jpg"
+        avatar: "https://bundui-images.netlify.app/avatars/02.png"
       }
     ]
   }
@@ -251,14 +251,14 @@ export default function Page() {
           <div className="mb-6 flex items-center justify-between">
             <div className="flex items-center gap-4">
               <div className="flex items-center gap-1">
-                <div className="flex h-8 w-8 items-center justify-center rounded-md bg-pink-100">
-                  <span className="text-sm font-semibold text-pink-600">C</span>
+                <div className="bg-accent-100 flex h-8 w-8 items-center justify-center rounded-md">
+                  <span className="text-accent-600 text-sm font-semibold">C</span>
                 </div>
-                <div className="flex h-8 w-8 items-center justify-center rounded-md bg-blue-100">
-                  <span className="text-sm font-semibold text-blue-600">D</span>
+                <div className="bg-accent-100 flex h-8 w-8 items-center justify-center rounded-md">
+                  <span className="text-accent-600 text-sm font-semibold">D</span>
                 </div>
-                <div className="flex h-8 w-8 items-center justify-center rounded-md bg-orange-100">
-                  <span className="text-sm font-semibold text-orange-600">A</span>
+                <div className="bg-accent-100 flex h-8 w-8 items-center justify-center rounded-md">
+                  <span className="text-accent-600 text-sm font-semibold">A</span>
                 </div>
                 <Button
                   variant="ghost"
@@ -278,8 +278,8 @@ export default function Page() {
                 <Bell className="h-4 w-4" />
               </Button>
               <Avatar className="h-8 w-8">
-                <AvatarImage src="/avatars/tahlia.jpg" />
-                <AvatarFallback className="bg-orange-500 text-sm text-white">T</AvatarFallback>
+                <AvatarImage src="https://bundui-images.netlify.app/avatars/05.png" />
+                <AvatarFallback className="bg-accent-500 text-sm text-white">T</AvatarFallback>
               </Avatar>
             </div>
           </div>

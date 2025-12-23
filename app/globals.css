@@ -1,13 +1,254 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
+@theme {
+  --tracking-*: initial;
+  --radius-*: initial;
+  --spacing: 0.25rem;
 
+  --font-sans:
+    var(--font-gothic), "SF Pro", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-sans--font-feature-settings: var(--default-font-feature-settings);
+  --font-sans--font-variation-settings: var(--default-font-variation-settings);
+
+  --accent-mix: 1;
+
+  --color-white: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 100%),
+    var(--color-accent-500) calc(10% * var(--accent-mix))
+  );
+  --color-gray-50: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 98.5%),
+    var(--color-accent-500) calc(14.5% * var(--accent-mix))
+  );
+  --color-gray-100: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 97%),
+    var(--color-accent-500) calc(20.5% * var(--accent-mix))
+  );
+  --color-gray-200: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 92.2%),
+    var(--color-accent-500) calc(26.9% * var(--accent-mix))
+  );
+  --color-gray-300: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 87%),
+    var(--color-accent-500) calc(37.1% * var(--accent-mix))
+  );
+  --color-gray-400: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 70.8%),
+    var(--color-accent-500) calc(43.9% * var(--accent-mix))
+  );
+  --color-gray-500: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 55.6%),
+    var(--color-accent-500) calc(55.6% * var(--accent-mix))
+  );
+  --color-gray-600: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 43.9%),
+    var(--color-accent-500) calc(70.8% * var(--accent-mix))
+  );
+  --color-gray-700: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 37.1%),
+    var(--color-accent-500) calc(87% * var(--accent-mix))
+  );
+  --color-gray-800: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 26.9%),
+    var(--color-accent-500) calc(92.2% * var(--accent-mix))
+  );
+  --color-gray-900: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 20.5%),
+    var(--color-accent-500) calc(97% * var(--accent-mix))
+  );
+  --color-gray-950: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 14.5%),
+    var(--color-accent-500) calc(98.5% * var(--accent-mix))
+  );
+  --color-black: color-mix(
+    in oklab,
+    color-mix(in oklab, CanvasText, Canvas 0%),
+    var(--color-accent-500) calc(100% * var(--accent-mix))
+  );
+
+  --radius-xs: calc(0.125rem * var(--radius));
+  --radius-sm: calc(0.25rem * var(--radius));
+  --radius-md: calc(0.375rem * var(--radius));
+  --radius-lg: calc(0.5rem * var(--radius));
+  --radius-xl: calc(0.75rem * var(--radius));
+  --radius-2xl: calc(1rem * var(--radius));
+  --radius-3xl: calc(1.5rem * var(--radius));
+  --radius-4xl: calc(2rem * var(--radius));
+
+  --text-xs: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), -3)), 1px),
+    var(--tmax)
+  );
+  --text-sm: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), -2)), 1px),
+    var(--tmax)
+  );
+  --text-base: clamp(var(--tmin), round(calc(16px * pow(var(--tratio, 1), 0)), 1px), var(--tmax));
+  --text-lg: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 1)), 1px),
+    var(--tmax)
+  );
+  --text-xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 2)), 1px),
+    var(--tmax)
+  );
+  --text-2xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 3)), 1px),
+    var(--tmax)
+  );
+  --text-3xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 4)), 1px),
+    var(--tmax)
+  );
+  --text-4xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 5)), 1px),
+    var(--tmax)
+  );
+  --text-5xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 6)), 1px),
+    var(--tmax)
+  );
+  --text-6xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 7)), 1px),
+    var(--tmax)
+  );
+  --text-7xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 8)), 1px),
+    var(--tmax)
+  );
+  --text-8xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 9)), 1px),
+    var(--tmax)
+  );
+  --text-9xl: clamp(
+    var(--tmin),
+    round(calc(var(--tbase) * pow(var(--tratio, 1), 10)), 1px),
+    var(--tmax)
+  );
+  --accent-c: 0.4;
+  --accent-h: 200;
+<<<<<<< Current (Your changes)
+  --color-accent-50: oklch(from var(--color-sky-50) l var(--accent-c) var(--accent-h));
+  --color-accent-100: oklch(from var(--color-sky-100) l var(--accent-c) var(--accent-h));
+  --color-accent-200: oklch(from var(--color-sky-200) l var(--accent-c) var(--accent-h));
+  --color-accent-300: oklch(from var(--color-sky-300) l var(--accent-c) var(--accent-h));
+  --color-accent-400: oklch(from var(--color-sky-400) l var(--accent-c) var(--accent-h));
+  --color-accent-500: oklch(from var(--color-sky-500) l var(--accent-c) var(--accent-h));
+  --color-accent-600: oklch(from var(--color-sky-600) l var(--accent-c) var(--accent-h));
+  --color-accent-700: oklch(from var(--color-sky-700) l var(--accent-c) var(--accent-h));
+  --color-accent-800: oklch(from var(--color-sky-800) l var(--accent-c) var(--accent-h));
+  --color-accent-900: oklch(from var(--color-sky-900) l var(--accent-c) var(--accent-h));
+  --color-accent-950: oklch(from var(--color-sky-950) l var(--accent-c) var(--accent-h));
+=======
+  --color-accent-50: oklch(from var(--color-gray-50) l var(--accent-c) var(--accent-h));
+  --color-accent-100: oklch(from var(--color-gray-100) l var(--accent-c) var(--accent-h));
+  --color-accent-200: oklch(from var(--color-gray-200) l var(--accent-c) var(--accent-h));
+  --color-accent-300: oklch(from var(--color-gray-300) l var(--accent-c) var(--accent-h));
+  --color-accent-400: oklch(from var(--color-gray-400) l var(--accent-c) var(--accent-h));
+  --color-accent-500: oklch(from var(--color-gray-500) l var(--accent-c) var(--accent-h));
+  --color-accent-600: oklch(from var(--color-gray-600) l var(--accent-c) var(--accent-h));
+  --color-accent-700: oklch(from var(--color-gray-700) l var(--accent-c) var(--accent-h));
+  --color-accent-800: oklch(from var(--color-gray-800) l var(--accent-c) var(--accent-h));
+  --color-accent-900: oklch(from var(--color-gray-900) l var(--accent-c) var(--accent-h));
+  --color-accent-950: oklch(from var(--color-gray-950) l var(--accent-c) var(--accent-h));
+>>>>>>> Incoming (Background Agent changes)
+
+  --font-weight-thin: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), -3)), 5),
+    var(--wmax)
+  );
+  --font-weight-extralight: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), -2)), 5),
+    var(--wmax)
+  );
+  --font-weight-light: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), -1)), 5),
+    var(--wmax)
+  );
+  --font-weight-normal: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), 0)), 5),
+    var(--wmax)
+  );
+  --font-weight-medium: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), 1)), 5),
+    var(--wmax)
+  );
+  --font-weight-semibold: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), 2)), 5),
+    var(--wmax)
+  );
+  --font-weight-bold: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), 3)), 5),
+    var(--wmax)
+  );
+  --font-weight-extrabold: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), 4)), 5),
+    var(--wmax)
+  );
+  --font-weight-black: clamp(
+    var(--wmin),
+    round(calc(var(--wbase) * pow(var(--wratio, 1), 5)), 5),
+    var(--wmax)
+  );
+
+  --lh-target: 1;
+  --lh-adjust: -0.5;
+  --lh-threshold: (max(1em, 1rem) - 1rem);
+  --lh: (var(--lh-threshold) * var(--lh-adjust) + var(--lh-target) * 1em);
+}
+
+/* @custom-variant dark (&:is(.dark *)); */
+@utility font-caps {
+  font-feature-settings:
+    "liga", "pnum", "calt", "ss07", "ss09", "ss14", "ss17", "kern", "c2sc", "smcp";
+  font-variation-settings: "wdth" 90;
+  text-box: trim-both cap alphabetic;
+  white-space: nowrap;
+  word-spacing: 0.1ch;
+}
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
-  --font-heading: var(--font-heading);
+  --font-sans:
+    var(--font-gothic), "SF Pro", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-heading:
+    var(--font-canela), var(--font-gothic), "SF Pro", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: var(--font-canela), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -44,8 +285,8 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
+  --radius: 1.337rem;
+  /* --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
@@ -75,7 +316,7 @@
   --sidebar-accent: oklch(0.97 0 0);
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --sidebar-ring: oklch(0.708 0 0); */
 }
 
 .dark {
@@ -113,15 +354,6 @@
 }
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-muted/30 dark:bg-background text-foreground;
-  }
-}
-
-@layer base {
   pre::-webkit-scrollbar {
     width: 5px;
   }
@@ -136,8 +368,225 @@
     scrollbar-width: thin;
     scrollbar-color: var(--border) transparent;
   }
-  .backy  {
-    background-image: linear-gradient(153.68deg, #17191D 0%, #0C152C
-    45.82%);
+  .backy {
+    background-image: linear-gradient(153.68deg, #17191d 0%, #0c152c 45.82%);
+  }
+}
+
+@layer base {
+  :where(&, :scope) {
+    :where(*, ::before, ::after, ::backdrop, ::file-selector-button) {
+      font: inherit;
+      color: inherit;
+      vertical-align: inherit;
+      field-sizing: inherit;
+      cursor: inherit;
+      scrollbar-color: inherit;
+      scrollbar-width: inherit;
+      scrollbar-gutter: inherit;
+      text-emphasis-color: var(--color-accent-500);
+      text-decoration-color: var(--color-accent-500);
+      outline-color: var(--color-accent-500);
+      column-rule-color: var(--color-gray-500);
+      caret-color: var(--color-accent-500);
+      accent-color: var(--color-accent-500);
+
+      &:where(:not(.rounded-full)) {
+        &,
+        &:before,
+        &:after {
+          corner-shape: superellipse(1.6667);
+        }
+      }
+    }
+
+    background-color: var(--color-white);
+    color: var(--color-black);
+    scroll-behavior: smooth;
+    scrollbar-color: var(--color-gray-500) #0000;
+    scrollbar-width: thin;
+    scrollbar-gutter: stable;
+    --tratio: 8/5;
+    --tbase: 1.125rem;
+    --tmin: 0.75rem;
+    --tmax: 8rem;
+    --sratio: 1.4;
+    --wratio: 5/4;
+    --wbase: 420;
+    --wmin: 325;
+    --wmax: 625;
+
+    /* @media (prefers-color-scheme: dark) {
+      --wbase: 350;
+      --wmin: 125;
+      --wmax: 700;
+    } */
+    --target-radius: 2;
+    --radius: var(--target-radius);
+    @supports (corner-shape: superellipse(var(--target-radius))) {
+      --radius: calc(var(--target-radius) * 3);
+    }
+    /* Cross-browser font smoothing */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    /* Enhanced text rendering */
+    text-rendering: optimizeLegibility; /* Prioritize legibility */
+
+    /* Modern font features */
+
+    font-size: minmax;
+    font-weight: var(--font-weight-normal);
+    line-height: normal;
+
+    /* Prevent mobile text size adjustments */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+
+    /* Disable font synthesis for precise control */
+    font-synthesis: none;
+
+    /* Allow UA system colors to follow light and dark schemes */
+    color-scheme: light dark;
+    text-wrap: pretty;
+
+    field-sizing: content;
+    -webkit-tap-highlight-color: transparent;
+    block-size: 100%;
+    interpolate-size: allow-keywords;
+    quotes: "\201C" "\201D" "\2018" "\2019";
+
+    :where(body) {
+      min-block-size: 100%;
+      line-height: calc(var(--lh));
+      --lh-target: 1.4;
+      --lh-adjust: -0.4;
+      --lh-threshold: (max(1em, 1rem) - 1rem);
+      --lh: (var(--lh-threshold) * var(--lh-adjust) + var(--lh-target) * 1em);
+
+      :where(svg) {
+        overflow: visible;
+        object-rendering: geometricPrecision;
+      }
+    }
+  }
+}
+
+@layer utilities {
+  /* Target elements that are typically medium to bold weight */
+  :root {
+    *:is(::before, ::after, ::backdrop, ::file-selector-button) {
+      letter-spacing: initial;
+      line-height: initial;
+    }
+    p,
+    p span,
+    p a,
+    p strong,
+    p em,
+    p b,
+    p i,
+    p u,
+    p s,
+    p q,
+    p blockquote,
+    p ol,
+    p ul,
+    p li,
+    p small,
+    :where(
+      .text-sm,
+      .text-base,
+      .text-lg,
+      .text-xl,
+      .text-2xl,
+      .text-3xl,
+      .text-4xl,
+      .text-5xl,
+      .text-6xl,
+      .text-7xl,
+      .text-8xl,
+      .text-9xl
+    ) {
+      line-height: calc(var(--lh));
+      text-wrap: pretty;
+    }
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    :where(.text-2xl, .text-3xl, .text-4xl, .text-5xl, .text-6xl, .text-7xl, .text-8xl, .text-9xl) {
+      line-height: calc(var(--lh));
+      text-wrap: balance;
+      word-spacing: 0.05ch;
+    }
+  }
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+h1 {
+  font-style: italic;
+}
+@utility trim-none {
+  text-box: initial;
+}
+
+/* View Transitions - subtle crossfade with slight vertical movement */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation:
+    fade-out 180ms ease-out forwards,
+    slide-out 180ms ease-out forwards;
+}
+
+::view-transition-new(root) {
+  animation:
+    fade-in 220ms ease-in 60ms forwards,
+    slide-in 220ms ease-out 60ms forwards;
+}
+
+@keyframes fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-out {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateY(6px);
+  }
+  to {
+    transform: translateY(0);
   }
 }

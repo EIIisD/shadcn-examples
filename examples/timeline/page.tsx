@@ -106,7 +106,7 @@ export function AdvancedTimeline({ activities }: AdvancedTimelineProps) {
                   )}
                   {activity.status && (
                     <Badge variant={activity.status.variant} className="ml-1">
-                      <div className="mr-1 h-2 w-2 rounded-full bg-green-500" />
+                      <div className="mr-1 h-2 w-2 rounded-full bg-accent-500" />
                       {activity.status.label}
                     </Badge>
                   )}

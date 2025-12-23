@@ -36,11 +36,11 @@ import {
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
 const fileTypeColors = {
-  Documents: "bg-blue-500",
-  Image: "bg-purple-500",
-  Video: "bg-purple-300",
-  Audio: "bg-yellow-500",
-  ZIP: "bg-red-500"
+  Documents: "bg-accent-500",
+  Image: "bg-accent-500",
+  Video: "bg-accent-300",
+  Audio: "bg-accent-500",
+  ZIP: "bg-gray-500"
 };
 
 const sidebarItems = [
@@ -222,7 +222,7 @@ export default function FileManagerDashboard() {
                   stroke="currentColor"
                   strokeWidth="2"
                   strokeDasharray="65, 100"
-                  className="text-purple-600"
+                  className="text-accent-600"
                 />
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
@@ -323,7 +323,7 @@ export default function FileManagerDashboard() {
               </SheetContent>
             </Sheet>
 
-            <Button className="bg-primary hover:bg-purple-700" size="sm">
+            <Button className="bg-primary hover:bg-accent-700" size="sm">
               <Upload className="h-4 w-4 lg:mr-2" />
               <span className="hidden sm:inline">Upload file</span>
             </Button>
@@ -338,7 +338,7 @@ export default function FileManagerDashboard() {
               <DropdownMenuTrigger asChild>
                 <Button variant="ghost" className="flex items-center gap-2">
                   <Avatar className="h-8 w-8">
-                    <AvatarImage src="/robert-fox-profile.png" />
+                    <AvatarImage src="https://bundui-images.netlify.app/avatars/07.png" />
                     <AvatarFallback>RF</AvatarFallback>
                   </Avatar>
                   <span className="hidden md:inline">Robert Fox</span>
@@ -369,7 +369,7 @@ export default function FileManagerDashboard() {
             <div className="mb-8">
               <div className="mb-4 flex items-center justify-between">
                 <h2 className="text-base font-medium lg:text-lg">Recently modified</h2>
-                <Button variant="ghost" className="text-sm text-purple-600 hover:text-purple-700">
+                <Button variant="ghost" className="text-accent-600 hover:text-accent-700 text-sm">
                   View all →
                 </Button>
               </div>
@@ -411,23 +411,23 @@ export default function FileManagerDashboard() {
 
               <div className="mb-6 flex items-center gap-2 overflow-x-auto pb-2">
                 <div className="flex items-center gap-1 whitespace-nowrap">
-                  <div className="h-4 w-4 rounded-sm bg-blue-500"></div>
+                  <div className="bg-accent-500 h-4 w-4 rounded-sm"></div>
                   <span className="text-muted-foreground text-sm">Documents</span>
                 </div>
                 <div className="flex items-center gap-1 whitespace-nowrap">
-                  <div className="h-4 w-4 rounded-sm bg-purple-500"></div>
+                  <div className="bg-accent-500 h-4 w-4 rounded-sm"></div>
                   <span className="text-muted-foreground text-sm">Image</span>
                 </div>
                 <div className="flex items-center gap-1 whitespace-nowrap">
-                  <div className="h-4 w-4 rounded-sm bg-purple-300"></div>
+                  <div className="bg-accent-300 h-4 w-4 rounded-sm"></div>
                   <span className="text-muted-foreground text-sm">Video</span>
                 </div>
                 <div className="flex items-center gap-1 whitespace-nowrap">
-                  <div className="h-4 w-4 rounded-sm bg-yellow-500"></div>
+                  <div className="bg-accent-500 h-4 w-4 rounded-sm"></div>
                   <span className="text-muted-foreground text-sm">Audio</span>
                 </div>
                 <div className="flex items-center gap-1 whitespace-nowrap">
-                  <div className="h-4 w-4 rounded-sm bg-red-500"></div>
+                  <div className="h-4 w-4 rounded-sm bg-gray-500"></div>
                   <span className="text-muted-foreground text-sm">ZIP</span>
                 </div>
               </div>

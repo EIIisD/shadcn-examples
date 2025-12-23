@@ -104,10 +104,10 @@ export default function Page() {
               <CardContent className="space-y-6">
                 <div className="space-y-2">
                   <Label htmlFor="name">
-                    Product Name <span className="text-red-500">*</span>
+                    Product Name <span className="text-gray-500">*</span>
                   </Label>
                   <Input id="name" placeholder="Product Name" {...register("name")} />
-                  {errors.name && <p className="text-sm text-red-500">{errors.name.message}</p>}
+                  {errors.name && <p className="text-sm text-gray-500">{errors.name.message}</p>}
                   <p className="text-muted-foreground text-sm">
                     A product name is required and recommended to be unique.
                   </p>
@@ -122,7 +122,7 @@ export default function Page() {
                     {...register("description")}
                   />
                   {errors.description && (
-                    <p className="text-sm text-red-500">{errors.description.message}</p>
+                    <p className="text-sm text-gray-500">{errors.description.message}</p>
                   )}
                 </div>
               </CardContent>
@@ -134,11 +134,11 @@ export default function Page() {
                 <CardTitle>Media</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="rounded-lg border-2 border-dashed border-purple-300 bg-purple-50 p-12 text-center">
-                  <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center text-2xl text-purple-400">
+                <div className="rounded-lg border-2 border-dashed border-accent-300 bg-accent-50 p-12 text-center">
+                  <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center text-2xl text-accent-400">
                     📁
                   </div>
-                  <p className="text-purple-600">Drop files here to upload</p>
+                  <p className="text-accent-600">Drop files here to upload</p>
                 </div>
               </CardContent>
             </Card>
@@ -195,11 +195,11 @@ export default function Page() {
               <CardContent className="space-y-6">
                 <div className="space-y-2">
                   <Label htmlFor="basePrice">
-                    Base Price <span className="text-red-500">*</span>
+                    Base Price <span className="text-gray-500">*</span>
                   </Label>
                   <Input id="basePrice" placeholder="Product Price" {...register("basePrice")} />
                   {errors.basePrice && (
-                    <p className="text-sm text-red-500">{errors.basePrice.message}</p>
+                    <p className="text-sm text-gray-500">{errors.basePrice.message}</p>
                   )}
                   <p className="text-muted-foreground text-sm">Set the product price.</p>
                 </div>
@@ -233,7 +233,7 @@ export default function Page() {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="taxClass">
-                      Tax Class <span className="text-red-500">*</span>
+                      Tax Class <span className="text-gray-500">*</span>
                     </Label>
                     <Select>
                       <SelectTrigger className="w-full">
@@ -250,11 +250,11 @@ export default function Page() {
 
                   <div className="space-y-2">
                     <Label htmlFor="vatAmount">
-                      VAT Amount (%) <span className="text-red-500">*</span>
+                      VAT Amount (%) <span className="text-gray-500">*</span>
                     </Label>
                     <Input id="vatAmount" placeholder="0" {...register("vatAmount")} />
                     {errors.vatAmount && (
-                      <p className="text-sm text-red-500">{errors.vatAmount.message}</p>
+                      <p className="text-sm text-gray-500">{errors.vatAmount.message}</p>
                     )}
                     <p className="text-muted-foreground text-sm">Set the product VAT about.</p>
                   </div>
@@ -271,11 +271,11 @@ export default function Page() {
                 <CardTitle>Thumbnail</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="rounded-lg border-2 border-dashed border-purple-300 bg-purple-50 p-8 text-center">
-                  <div className="mx-auto mb-2 flex h-8 w-8 items-center justify-center text-xl text-purple-400">
+                <div className="rounded-lg border-2 border-dashed border-accent-300 bg-accent-50 p-8 text-center">
+                  <div className="mx-auto mb-2 flex h-8 w-8 items-center justify-center text-xl text-accent-400">
                     🖼️
                   </div>
-                  <p className="text-sm text-purple-600">Drop Thumbnail here to upload</p>
+                  <p className="text-sm text-accent-600">Drop Thumbnail here to upload</p>
                 </div>
                 <p className="text-muted-foreground mt-2 text-xs">
                   Set the product thumbnail image. Only *.png, *.jpg and *.jpeg image files are
@@ -289,7 +289,7 @@ export default function Page() {
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   Status
-                  <div className="h-2 w-2 rounded-full bg-green-500"></div>
+                  <div className="h-2 w-2 rounded-full bg-accent-500"></div>
                 </CardTitle>
                 <CardDescription>Set the product status.</CardDescription>
               </CardHeader>
@@ -320,7 +320,7 @@ export default function Page() {
                       <Badge
                         key={category}
                         variant="secondary"
-                        className="bg-purple-100 text-purple-700">
+                        className="bg-accent-100 text-accent-700">
                         <span
                           className="mr-1 cursor-pointer"
                           onClick={() => removeCategory(category)}>

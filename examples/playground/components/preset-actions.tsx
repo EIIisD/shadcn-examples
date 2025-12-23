@@ -51,7 +51,7 @@ export function PresetActions() {
             Content filter preferences
           </DropdownMenuItem>
           <DropdownMenuSeparator />
-          <DropdownMenuItem onSelect={() => setShowDeleteDialog(true)} className="text-red-600">
+          <DropdownMenuItem onSelect={() => setShowDeleteDialog(true)} className="text-gray-600">
             Delete preset
           </DropdownMenuItem>
         </DropdownMenuContent>

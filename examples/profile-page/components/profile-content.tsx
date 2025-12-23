@@ -84,7 +84,7 @@ export default function ProfileContent() {
                 <Label className="text-base">Account Status</Label>
                 <p className="text-muted-foreground text-sm">Your account is currently active</p>
               </div>
-              <Badge variant="outline" className="border-green-200 bg-green-50 text-green-700">
+              <Badge variant="outline" className="border-accent-200 bg-accent-50 text-accent-700">
                 Active
               </Badge>
             </div>
@@ -167,7 +167,7 @@ export default function ProfileContent() {
                   </p>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Badge variant="outline" className="border-green-200 bg-green-50 text-green-700">
+                  <Badge variant="outline" className="border-accent-200 bg-accent-50 text-accent-700">
                     Enabled
                   </Badge>
                   <Button variant="outline" size="sm">

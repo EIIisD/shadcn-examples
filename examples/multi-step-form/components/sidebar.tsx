@@ -18,7 +18,7 @@ export const Sidebar = ({ steps, className }: OnboardingSidebarProps) => {
   return (
     <div
       className={cn(
-        "relative flex min-h-screen w-80 flex-col bg-gradient-to-b from-black to-indigo-700 p-6 text-white",
+        "to-accent-700 relative flex min-h-screen w-80 flex-col bg-gradient-to-b from-black p-6 text-white",
         className
       )}>
       <div className="mb-12 flex items-center gap-3 pt-4">
@@ -38,7 +38,7 @@ export const Sidebar = ({ steps, className }: OnboardingSidebarProps) => {
               className={cn(
                 "flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full border-2",
                 step.completed
-                  ? "border-green-400 bg-green-400"
+                  ? "border-accent-400 bg-accent-400"
                   : step.current
                     ? "border-white bg-transparent"
                     : "border-white/30"

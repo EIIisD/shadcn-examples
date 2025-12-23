@@ -22,10 +22,10 @@ export default function ProductDetailPage() {
           <h1 className="text-3xl font-bold">Stonewind Trekker</h1>
           <div className="flex items-center gap-2">
             <div className="flex items-center gap-0.5">
-              <Star className="h-4 w-4 fill-yellow-500 text-yellow-500" />
-              <Star className="h-4 w-4 fill-yellow-500 text-yellow-500" />
-              <Star className="h-4 w-4 fill-yellow-500 text-yellow-500" />
-              <Star className="h-4 w-4 fill-yellow-500 text-yellow-500" />
+              <Star className="h-4 w-4 fill-accent-500 text-accent-500" />
+              <Star className="h-4 w-4 fill-accent-500 text-accent-500" />
+              <Star className="h-4 w-4 fill-accent-500 text-accent-500" />
+              <Star className="h-4 w-4 fill-accent-500 text-accent-500" />
               <Star className="h-4 w-4 fill-gray-300 text-gray-300" />
             </div>
             <span className="text-sm text-gray-500">4.9</span>
@@ -82,7 +82,7 @@ export default function ProductDetailPage() {
               alt="Stonewind Trekker Jacket"
               className="aspect-4/3 h-[410px] w-full rounded-lg border object-cover"
             />
-            <div className="absolute top-4 left-4 rounded-full bg-red-500 px-3 py-1 text-xs font-medium text-white">
+            <div className="absolute top-4 left-4 rounded-full bg-accent-500 px-3 py-1 text-xs font-medium text-white">
               New Arrival
             </div>
             <Button
@@ -115,11 +115,18 @@ export default function ProductDetailPage() {
               <Label htmlFor="color" className="text-base font-medium">
                 Color (Ocean Blue)
               </Label>
-              <RadioGroup id="color" defaultValue="ocean-blue" className="flex items-center gap-3">
+              <RadioGroup
+                id="color"
+                defaultValue="ocean-accent"
+                className="flex items-center gap-3">
                 <Label
-                  htmlFor="color-ocean-blue"
+                  htmlFor="color-ocean-accent"
                   className="relative cursor-pointer rounded-full border-2 border-transparent data-[state=checked]:border-gray-900">
-                  <RadioGroupItem id="color-ocean-blue" value="ocean-blue" className="sr-only" />
+                  <RadioGroupItem
+                    id="color-ocean-accent"
+                    value="ocean-accent"
+                    className="sr-only"
+                  />
                   <img
                     src="https://placehold.co/600x400?text=01"
                     alt="Ocean Blue color"
@@ -212,7 +219,7 @@ export default function ProductDetailPage() {
                 <ShoppingBagIcon />
                 Add to Cart
               </Button>
-              <Button className="h-12 flex-1 bg-[#D9FF66] text-lg text-gray-900 hover:bg-[#c6eb5e]">
+              <Button className="h-12 flex-1 bg-accent-400 text-lg text-gray-900 hover:bg-accent-500">
                 Buy Now
               </Button>
             </div>

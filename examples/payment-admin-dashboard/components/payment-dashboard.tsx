@@ -151,13 +151,13 @@ const sidebarItems = [
 function getStatusBadge(status: string) {
   switch (status) {
     case "Paid":
-      return <Badge className="bg-green-100 text-green-800 hover:bg-green-100">{status}</Badge>;
+      return <Badge className="bg-accent-100 text-accent-800 hover:bg-accent-100">{status}</Badge>;
     case "Partially Paid":
-      return <Badge className="bg-blue-100 text-blue-800 hover:bg-blue-100">{status}</Badge>;
+      return <Badge className="bg-accent-100 text-accent-800 hover:bg-accent-100">{status}</Badge>;
     case "Due in 14 days":
-      return <Badge className="bg-purple-100 text-purple-800 hover:bg-purple-100">{status}</Badge>;
+      return <Badge className="bg-accent-100 text-accent-800 hover:bg-accent-100">{status}</Badge>;
     default:
-      return <Badge className="bg-red-100 text-red-800 hover:bg-red-100">{status}</Badge>;
+      return <Badge className="bg-gray-100 text-gray-800 hover:bg-gray-100">{status}</Badge>;
   }
 }
 
@@ -169,7 +169,7 @@ function MobileSidebar() {
           <Menu className="h-5 w-5" />
         </Button>
       </SheetTrigger>
-      <SheetContent side="left" className="w-64 bg-slate-900 p-0 text-white">
+      <SheetContent side="left" className="w-64 bg-gray-900 p-0 text-white">
         <SidebarContent />
       </SheetContent>
     </Sheet>
@@ -180,9 +180,9 @@ function SidebarContent() {
   return (
     <>
       {/* Logo */}
-      <div className="border-b border-slate-800 p-6">
+      <div className="border-b border-gray-800 p-6">
         <div className="flex items-center gap-3">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-purple-600">
+          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-600">
             <div className="h-4 w-4 rounded-full bg-white"></div>
           </div>
           <span className="text-lg font-semibold text-white">Dashboard</span>
@@ -190,12 +190,12 @@ function SidebarContent() {
       </div>
 
       {/* Search */}
-      <div className="border-b border-slate-800 p-4">
+      <div className="border-b border-gray-800 p-4">
         <div className="relative">
-          <Search className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 transform text-slate-400" />
+          <Search className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 transform text-gray-400" />
           <Input
             placeholder="Search"
-            className="border-slate-700 bg-slate-800 pl-10 text-white placeholder:text-slate-400"
+            className="border-gray-700 bg-gray-800 pl-10 text-white placeholder:text-gray-400"
           />
         </div>
       </div>
@@ -208,8 +208,8 @@ function SidebarContent() {
               <div
                 className={`flex cursor-pointer items-center justify-between rounded-lg p-3 transition-colors ${
                   item.active
-                    ? "bg-slate-800 text-white"
-                    : "text-slate-300 hover:bg-slate-800 hover:text-white"
+                    ? "bg-gray-800 text-white"
+                    : "text-gray-300 hover:bg-gray-800 hover:text-white"
                 }`}>
                 <div className="flex items-center gap-3">
                   <item.icon className="h-5 w-5" />
@@ -223,17 +223,17 @@ function SidebarContent() {
       </nav>
 
       {/* User Profile */}
-      <div className="border-t border-slate-800 p-4">
+      <div className="border-t border-gray-800 p-4">
         <div className="flex items-center gap-3">
           <Avatar className="h-10 w-10">
-            <AvatarImage src="/professional-headshot.png" />
+            <AvatarImage src="https://bundui-images.netlify.app/avatars/09.png" />
             <AvatarFallback>DS</AvatarFallback>
           </Avatar>
           <div className="flex-1">
             <div className="text-sm font-medium text-white">Darrell Steward</div>
-            <div className="text-xs text-slate-400">darrell@example.com</div>
+            <div className="text-xs text-gray-400">darrell@example.com</div>
           </div>
-          <MoreHorizontal className="h-4 w-4 text-slate-400" />
+          <MoreHorizontal className="h-4 w-4 text-gray-400" />
         </div>
       </div>
     </>
@@ -244,7 +244,7 @@ export default function PaymentDashboard() {
   return (
     <div className="bg-background flex h-screen">
       {/* Desktop Sidebar */}
-      <div className="hidden w-64 flex-col bg-slate-900 md:flex">
+      <div className="hidden w-64 flex-col bg-gray-900 md:flex">
         <SidebarContent />
       </div>
 
@@ -278,33 +278,33 @@ export default function PaymentDashboard() {
               <Card>
                 <CardContent className="p-4 md:p-6">
                   <div className="mb-2 flex items-center gap-3">
-                    <div className="h-2 w-2 rounded-full bg-purple-500"></div>
+                    <div className="h-2 w-2 rounded-full bg-accent-500"></div>
                     <span className="text-muted-foreground text-sm">Total Invoices</span>
                   </div>
                   <div className="mb-1 text-2xl font-bold text-gray-900 md:text-3xl">$152.9k</div>
-                  <div className="text-sm text-green-600">+15.0 /month</div>
+                  <div className="text-sm text-accent-600">+15.0 /month</div>
                 </CardContent>
               </Card>
 
               <Card>
                 <CardContent className="p-4 md:p-6">
                   <div className="mb-2 flex items-center gap-3">
-                    <div className="h-2 w-2 rounded-full bg-green-500"></div>
+                    <div className="h-2 w-2 rounded-full bg-accent-500"></div>
                     <span className="text-muted-foreground text-sm">Paid Invoices</span>
                   </div>
                   <div className="mb-1 text-2xl font-bold text-gray-900 md:text-3xl">$109.3k</div>
-                  <div className="text-sm text-green-600">+10.47 /month</div>
+                  <div className="text-sm text-accent-600">+10.47 /month</div>
                 </CardContent>
               </Card>
 
               <Card>
                 <CardContent className="p-4 md:p-6">
                   <div className="mb-2 flex items-center gap-3">
-                    <div className="h-2 w-2 rounded-full bg-orange-500"></div>
+                    <div className="h-2 w-2 rounded-full bg-accent-500"></div>
                     <span className="text-muted-foreground text-sm">Pending Invoices</span>
                   </div>
                   <div className="mb-1 text-2xl font-bold text-gray-900 md:text-3xl">$43k</div>
-                  <div className="text-sm text-green-600">+0.78 /month</div>
+                  <div className="text-sm text-accent-600">+0.78 /month</div>
                 </CardContent>
               </Card>
             </div>
@@ -320,7 +320,7 @@ export default function PaymentDashboard() {
               <CardContent className="pt-0">
                 <div className="mb-2 text-xs text-gray-500">Total Unpaid Invoices $43,078</div>
                 <div className="bg-muted mb-4 h-2 w-full rounded-full">
-                  <div className="h-2 rounded-full bg-purple-600" style={{ width: "62%" }}></div>
+                  <div className="h-2 rounded-full bg-accent-600" style={{ width: "62%" }}></div>
                 </div>
                 <div className="mb-3 text-xs text-gray-500">CURRENT/OVERDUE</div>
                 <div className="flex justify-between">
@@ -351,29 +351,29 @@ export default function PaymentDashboard() {
                 <div className="mb-4 h-48 md:h-64">
                   <ResponsiveContainer width="100%" height="100%">
                     <AreaChart data={cashFlowData}>
-                      <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" />
+                      <CartesianGrid strokeDasharray="3 3" stroke="oklch(var(--color-gray-200))" />
                       <XAxis
                         dataKey="month"
                         axisLine={false}
                         tickLine={false}
-                        tick={{ fontSize: 12, fill: "#666" }}
+                        tick={{ fontSize: 12, fill: "oklch(var(--color-gray-600))" }}
                       />
                       <YAxis
                         axisLine={false}
                         tickLine={false}
-                        tick={{ fontSize: 12, fill: "#666" }}
+                        tick={{ fontSize: 12, fill: "oklch(var(--color-gray-600))" }}
                       />
                       <Area
                         type="monotone"
                         dataKey="value"
-                        stroke="#8b5cf6"
+                        stroke="oklch(var(--color-accent-600))"
                         strokeWidth={2}
                         fill="url(#colorGradient)"
                       />
                       <defs>
                         <linearGradient id="colorGradient" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="5%" stopColor="#8b5cf6" stopOpacity={0.3} />
-                          <stop offset="95%" stopColor="#8b5cf6" stopOpacity={0.05} />
+                          <stop offset="5%" stopColor="oklch(var(--color-accent-600))" stopOpacity={0.3} />
+                          <stop offset="95%" stopColor="oklch(var(--color-accent-600))" stopOpacity={0.05} />
                         </linearGradient>
                       </defs>
                     </AreaChart>
@@ -390,11 +390,11 @@ export default function PaymentDashboard() {
 
                 <div className="space-y-3">
                   <div>
-                    <div className="mb-1 text-xs text-green-600">Incoming</div>
+                    <div className="mb-1 text-xs text-accent-600">Incoming</div>
                     <div className="text-lg font-semibold">$106.6k</div>
                   </div>
                   <div>
-                    <div className="mb-1 text-xs text-red-600">Outgoing</div>
+                    <div className="mb-1 text-xs text-gray-600">Outgoing</div>
                     <div className="text-lg font-semibold">$798.5k</div>
                   </div>
                 </div>
@@ -411,7 +411,7 @@ export default function PaymentDashboard() {
                   <Info className="h-4 w-4 text-gray-400" />
                 </CardTitle>
                 <div className="flex items-center gap-2">
-                  <Button className="bg-purple-600 text-sm hover:bg-purple-700">
+                  <Button className="bg-accent-600 text-sm hover:bg-accent-700">
                     <Plus className="mr-2 h-4 w-4" />
                     <span className="hidden sm:inline">New Invoice</span>
                     <span className="sm:hidden">New</span>
@@ -452,7 +452,7 @@ export default function PaymentDashboard() {
                     {invoices.map((invoice, index) => (
                       <tr key={index} className="hover:bg-muted border-b">
                         <td className="p-3 md:p-4">
-                          <span className="text-sm font-medium text-blue-600">{invoice.id}</span>
+                          <span className="text-accent-600 text-sm font-medium">{invoice.id}</span>
                         </td>
                         <td className="p-3 text-sm md:p-4">{invoice.customer}</td>
                         <td className="p-3 md:p-4">{getStatusBadge(invoice.status)}</td>
@@ -490,7 +490,7 @@ export default function PaymentDashboard() {
                   <Button
                     variant="ghost"
                     size="sm"
-                    className="bg-purple-600 text-white hover:bg-purple-700">
+                    className="bg-accent-600 text-white hover:bg-accent-700">
                     1
                   </Button>
                   <Button variant="ghost" size="sm">

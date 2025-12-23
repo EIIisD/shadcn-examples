@@ -43,12 +43,12 @@ const brands = [
 ];
 
 const colors = [
-  { id: "red", label: "Red", color: "bg-red-500" },
-  { id: "orange", label: "Orange", color: "bg-orange-500" },
-  { id: "blue", label: "Blue", color: "bg-blue-500" },
+  { id: "red", label: "Red", color: "bg-gray-500" },
+  { id: "orange", label: "Orange", color: "bg-accent-500" },
+  { id: "blue", label: "Blue", color: "bg-accent-500" },
   { id: "black", label: "Black", color: "bg-black" },
   { id: "white", label: "White", color: "bg-white border" },
-  { id: "purple", label: "Purple", color: "bg-purple-500" },
+  { id: "purple", label: "Purple", color: "bg-accent-500" },
   { id: "gray", label: "Gray", color: "bg-gray-600" }
 ];
 
@@ -337,7 +337,7 @@ export default function ProductList() {
                         className="h-40 w-full rounded-md object-cover sm:h-48"
                       />
                       {product.isNew && (
-                        <Badge className="absolute top-2 left-2 bg-red-500 text-xs hover:bg-red-600">
+                        <Badge className="absolute top-2 left-2 bg-gray-500 text-xs hover:bg-gray-600">
                           New
                         </Badge>
                       )}
@@ -355,7 +355,7 @@ export default function ProductList() {
                       </h3>
 
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="text-base font-bold text-blue-600 sm:text-lg">
+                        <span className="text-accent-600 text-base font-bold sm:text-lg">
                           ${product.price.toFixed(2)}
                         </span>
                         {product.originalPrice && (
@@ -377,7 +377,7 @@ export default function ProductList() {
                               key={i}
                               className={`h-3 w-3 ${
                                 i < Math.floor(product.rating)
-                                  ? "fill-yellow-400 text-yellow-400"
+                                  ? "fill-accent-400 text-accent-400"
                                   : "text-gray-300"
                               }`}
                             />

@@ -25,7 +25,7 @@ const updates = [
     title: "Empty States Pages",
     description: "Added clean empty state layouts with clear call-to-actions.",
     icon: <PanelTopIcon className="h-5 w-5" />,
-    color: "bg-teal-500",
+    color: "bg-accent-500",
     url: "#"
   },
   {
@@ -34,7 +34,7 @@ const updates = [
     title: "Onboarding Flow Screens",
     description: "New onboarding screens to guide users step by step.",
     icon: <BookOpenTextIcon className="h-5 w-5" />,
-    color: "bg-green-500",
+    color: "bg-accent-500",
     url: "#"
   },
   {
@@ -43,7 +43,7 @@ const updates = [
     title: "Finance Dashboard",
     description: "Track revenue, expenses, and insights in a new dashboard.",
     icon: <CircleDollarSignIcon className="h-5 w-5" />,
-    color: "bg-lime-600",
+    color: "bg-accent-600",
     url: "#"
   },
   {
@@ -52,7 +52,7 @@ const updates = [
     title: "Tasks App",
     description: "Manage tasks with deadlines, priorities, and progress tracking.",
     icon: <ClipboardCheckIcon className="h-5 w-5" />,
-    color: "bg-orange-500",
+    color: "bg-accent-500",
     url: "#"
   },
   {
@@ -61,7 +61,7 @@ const updates = [
     title: "AI Image Generator",
     description: "Generate images with AI using prompts and style options.",
     icon: <ImageUpIcon className="h-5 w-5" />,
-    color: "bg-blue-500",
+    color: "bg-accent-500",
     url: "#"
   },
   {
@@ -70,7 +70,7 @@ const updates = [
     title: "Mail App",
     description: "Responsive mail client with inbox, search, and composer.",
     icon: <MailIcon className="h-5 w-5" />,
-    color: "bg-purple-500",
+    color: "bg-accent-500",
     url: "#"
   },
   {
@@ -79,7 +79,7 @@ const updates = [
     title: "Todo List App",
     description: "Simple to-do app with categories and quick add support.",
     icon: <ListTodoIcon className="h-5 w-5" />,
-    color: "bg-orange-500",
+    color: "bg-accent-500",
     url: "#"
   },
   {
@@ -88,7 +88,7 @@ const updates = [
     title: "POS App",
     description: "Point-of-sale app with catalog, orders, and sales tracking.",
     icon: <CookieIcon className="h-5 w-5" />,
-    color: "bg-yellow-600",
+    color: "bg-accent-600",
     url: "#"
   },
   {
@@ -98,7 +98,7 @@ const updates = [
     description:
       "First release with over 50 components, website templates and dashboard templates.",
     icon: <PartyPopperIcon className="h-5 w-5" />,
-    color: "bg-gradient-to-r from-blue-600 to-purple-600",
+    color: "bg-gradient-to-r from-accent-600 to-accent-700",
     url: "#"
   }
 ];
@@ -109,13 +109,13 @@ const Updates = () => {
   const getTypeColor = (type: string) => {
     switch (type) {
       case "Feature":
-        return "bg-green-100 text-green-700 dark:bg-green-950 dark:text-green-300";
+        return "bg-accent-100 text-accent-700 dark:bg-accent-950 dark:text-accent-300";
       case "Enhancement":
-        return "bg-blue-100 text-blue-700";
+        return "bg-accent-100 text-accent-700";
       case "Bug Fix":
-        return "bg-red-100 text-red-700";
+        return "bg-gray-100 text-gray-700";
       case "Major Release":
-        return "bg-purple-100 text-purple-700 dark:bg-purple-950 dark:text-purple-300";
+        return "bg-accent-100 text-accent-700 dark:bg-accent-950 dark:text-accent-300";
       default:
         return "bg-gray-100 text-gray-700";
     }

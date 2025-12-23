@@ -77,7 +77,7 @@ export const Content = ({ onContinue }: OnboardingContentProps) => {
                   <div
                     className={cn(
                       "h-2 w-2 rounded-full",
-                      selectedRole === role.id ? "bg-green-400" : "bg-onboarding-option-border"
+                      selectedRole === role.id ? "bg-accent-400" : "bg-onboarding-option-border"
                     )}></div>
                   {role.label}
                 </div>
@@ -105,7 +105,7 @@ export const Content = ({ onContinue }: OnboardingContentProps) => {
                     className={cn(
                       "h-2 w-2 rounded-full",
                       selectedAutomation.includes(option.id)
-                        ? "bg-green-400"
+                        ? "bg-accent-400"
                         : "bg-onboarding-option-border"
                     )}></div>
                   {option.label}

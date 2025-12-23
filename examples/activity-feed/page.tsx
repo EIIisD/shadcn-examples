@@ -94,13 +94,13 @@ const activityData = [
 const getStatusColor = (color: string) => {
   switch (color) {
     case "green":
-      return "bg-green-100 text-green-800";
+      return "bg-accent-100 text-accent-800";
     case "blue":
-      return "bg-blue-100 text-blue-800";
+      return "bg-accent-100 text-accent-800";
     case "red":
-      return "bg-red-100 text-red-800";
+      return "bg-gray-100 text-gray-800";
     case "orange":
-      return "bg-orange-100 text-orange-800";
+      return "bg-accent-100 text-accent-800";
     default:
       return "bg-gray-100 text-gray-800";
   }
@@ -109,9 +109,9 @@ const getStatusColor = (color: string) => {
 const getTagColor = (color: string) => {
   switch (color) {
     case "red":
-      return "bg-red-500";
+      return "bg-gray-500";
     case "blue":
-      return "bg-blue-500";
+      return "bg-accent-500";
     default:
       return "bg-gray-500";
   }
@@ -206,7 +206,7 @@ export default function Page() {
                             variant="secondary"
                             className={`${getStatusColor(item.status.color)} text-xs`}>
                             <div
-                              className={`mr-1 h-1.5 w-1.5 rounded-full md:h-2 md:w-2 ${item.status.color === "green" ? "bg-green-500" : item.status.color === "blue" ? "bg-blue-500" : "bg-gray-500"}`}
+                              className={`mr-1 h-1.5 w-1.5 rounded-full md:h-2 md:w-2 ${item.status.color === "green" ? "bg-accent-500" : item.status.color === "blue" ? "bg-accent-500" : "bg-gray-500"}`}
                             />
                             {item.status.text}
                           </Badge>

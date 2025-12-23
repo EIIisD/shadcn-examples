@@ -100,7 +100,7 @@ export default function OnboardingFlow() {
               <CardTitle>Choose Account Type</CardTitle>
               <CardDescription>
                 If you need more info, please check out{" "}
-                <Link href="#" className="text-purple-600 hover:underline">
+                <Link href="#" className="text-accent-600 hover:underline">
                   Help Page
                 </Link>
                 .
@@ -112,14 +112,14 @@ export default function OnboardingFlow() {
                 className={cn(
                   "cursor-pointer transition-all",
                   formData.accountType === "personal"
-                    ? "bg-muted border-purple-500 ring-2 ring-purple-500"
+                    ? "bg-muted border-accent-500 ring-accent-500 ring-2"
                     : "border-gray-200 hover:shadow-md"
                 )}
                 onClick={() => updateFormData("accountType", "personal")}>
                 <CardContent className="flex items-start space-x-4 p-6">
                   <div className="flex-shrink-0">
                     <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-gray-100">
-                      <User className="h-6 w-6 text-purple-600" />
+                      <User className="text-accent-600 h-6 w-6" />
                     </div>
                   </div>
                   <div>
@@ -135,14 +135,14 @@ export default function OnboardingFlow() {
                 className={cn(
                   "cursor-pointer transition-all",
                   formData.accountType === "corporate"
-                    ? "bg-muted border-purple-500 ring-2 ring-purple-500"
+                    ? "bg-muted border-accent-500 ring-accent-500 ring-2"
                     : "border-gray-200 hover:shadow-md"
                 )}
                 onClick={() => updateFormData("accountType", "corporate")}>
                 <CardContent className="flex items-start space-x-4 p-6">
                   <div className="flex-shrink-0">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-purple-100">
-                      <Briefcase className="h-6 w-6 text-purple-600" />
+                    <div className="bg-accent-100 flex h-12 w-12 items-center justify-center rounded-lg">
+                      <Briefcase className="text-accent-600 h-6 w-6" />
                     </div>
                   </div>
                   <div>
@@ -164,7 +164,7 @@ export default function OnboardingFlow() {
               <CardTitle>Account Info</CardTitle>
               <CardDescription>
                 If you need more info, please check out{" "}
-                <Link href="#" className="text-purple-600 hover:underline">
+                <Link href="#" className="text-accent-600 hover:underline">
                   Help Page
                 </Link>
                 .
@@ -182,7 +182,7 @@ export default function OnboardingFlow() {
                       className={cn(
                         "rounded-lg border-2 p-4 text-center transition-all",
                         formData.teamSize === size
-                          ? "bg-muted border-purple-500 ring-2 ring-purple-500"
+                          ? "bg-muted border-accent-500 ring-accent-500 ring-2"
                           : "border-gray-200 text-gray-700 hover:border-gray-300"
                       )}>
                       {size}
@@ -253,7 +253,7 @@ export default function OnboardingFlow() {
               <CardTitle>Business Details</CardTitle>
               <CardDescription>
                 If you need more info, please check out{" "}
-                <Link href="#" className="text-purple-600 hover:underline">
+                <Link href="#" className="text-accent-600 hover:underline">
                   Help Page
                 </Link>
                 .
@@ -307,7 +307,7 @@ export default function OnboardingFlow() {
               <CardTitle>Billing Details</CardTitle>
               <CardDescription>
                 If you need more info, please check out{" "}
-                <Link href="#" className="text-purple-600 hover:underline">
+                <Link href="#" className="text-accent-600 hover:underline">
                   Help Page
                 </Link>
                 .
@@ -317,7 +317,7 @@ export default function OnboardingFlow() {
             <div className="space-y-6">
               <div>
                 <Label htmlFor="nameOnCard" className="text-base font-medium">
-                  Name On Card <span className="text-red-500">*</span>
+                  Name On Card <span className="text-gray-500">*</span>
                 </Label>
                 <Input
                   id="nameOnCard"
@@ -329,7 +329,7 @@ export default function OnboardingFlow() {
 
               <div>
                 <Label htmlFor="cardNumber" className="text-base font-medium">
-                  Card Number <span className="text-red-500">*</span>
+                  Card Number <span className="text-gray-500">*</span>
                 </Label>
                 <div className="relative mt-2">
                   <Input
@@ -339,11 +339,11 @@ export default function OnboardingFlow() {
                     className="pr-20"
                   />
                   <div className="absolute top-1/2 right-3 flex -translate-y-1/2 transform space-x-1">
-                    <div className="flex h-5 w-8 items-center justify-center rounded bg-blue-600 text-xs font-bold text-white">
+                    <div className="bg-accent-600 flex h-5 w-8 items-center justify-center rounded text-xs font-bold text-white">
                       VISA
                     </div>
-                    <div className="h-5 w-8 rounded bg-red-500"></div>
-                    <div className="h-5 w-8 rounded bg-blue-400"></div>
+                    <div className="h-5 w-8 rounded bg-gray-500"></div>
+                    <div className="bg-accent-400 h-5 w-8 rounded"></div>
                   </div>
                 </div>
               </div>
@@ -351,7 +351,7 @@ export default function OnboardingFlow() {
               <div className="grid grid-cols-2 gap-4">
                 <div>
                   <Label className="text-base font-medium">
-                    Expiration Date <span className="text-red-500">*</span>
+                    Expiration Date <span className="text-gray-500">*</span>
                   </Label>
                   <div className="mt-2 grid grid-cols-2 gap-2">
                     <Select
@@ -386,7 +386,7 @@ export default function OnboardingFlow() {
                 </div>
                 <div>
                   <Label htmlFor="cvv" className="text-base font-medium">
-                    CVV <span className="text-red-500">*</span>
+                    CVV <span className="text-gray-500">*</span>
                   </Label>
                   <Input
                     id="cvv"
@@ -424,7 +424,7 @@ export default function OnboardingFlow() {
               <CardTitle>Your Are Done!</CardTitle>
               <CardDescription>
                 If you need more info, please{" "}
-                <Link href="#" className="text-purple-600 hover:underline">
+                <Link href="#" className="text-accent-600 hover:underline">
                   Sign In
                 </Link>
                 .
@@ -438,13 +438,13 @@ export default function OnboardingFlow() {
                 amazing audience.
               </p>
 
-              <Alert className="border-yellow-200 bg-yellow-50">
-                <AlertTriangle className="h-4 w-4 text-yellow-600" />
-                <AlertDescription className="text-yellow-800">
+              <Alert className="border-accent-200 bg-accent-50">
+                <AlertTriangle className="text-accent-600 h-4 w-4" />
+                <AlertDescription className="text-accent-800">
                   <strong>We need your attention!</strong>
                   <br />
                   To start using great tools, please,{" "}
-                  <Link href="#" className="font-medium text-purple-600 hover:underline">
+                  <Link href="#" className="text-accent-600 font-medium hover:underline">
                     Create Team Platform
                   </Link>
                 </AlertDescription>
@@ -470,9 +470,9 @@ export default function OnboardingFlow() {
                   className={cn(
                     "flex h-10 w-10 items-center justify-center rounded-full text-sm font-semibold transition-colors duration-300",
                     currentStep > step.id
-                      ? "bg-purple-600 text-white"
+                      ? "bg-accent-600 text-white"
                       : currentStep === step.id
-                        ? "bg-purple-500 text-white"
+                        ? "bg-accent-500 text-white"
                         : "bg-gray-200 text-gray-600"
                   )}>
                   {currentStep > step.id ? <Check className="h-5 w-5" /> : step.id}
@@ -488,7 +488,7 @@ export default function OnboardingFlow() {
                   <div
                     className={cn(
                       "absolute top-5 left-[calc(50%+20px)] h-0.5 w-[calc(100%-40px)] -translate-y-1/2 bg-gray-200 transition-colors duration-300",
-                      currentStep > step.id && "bg-purple-400"
+                      currentStep > step.id && "bg-accent-400"
                     )}
                   />
                 )}
